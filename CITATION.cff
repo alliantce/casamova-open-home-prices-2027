@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this open home service price dataset in research, journalism, or software, please cite it using the metadata below (CC-BY-4.0)."
+type: dataset
+title: "casamova Open Home Service Prices (2027)"
+abstract: "Open benchmark dataset covering 719 residential home improvement, repair, and maintenance scopes across Portugal (EUR), the United Kingdom (GBP), Ireland (EUR), and Brazil (BRL), mirrored verbatim from the live casamova Public Price API (v1.0.0) under CC-BY-4.0."
+version: "1.0.0"
+date-released: "2026-12-21"
+license: CC-BY-4.0
+url: "https://casamova.com/api/public/prices/index.json"
+authors:
+  - name: "casamova (miMOTIVE Unipessoal, Lda.)"
+    city: "Almada"
+    country: "PT"
+    website: "https://casamova.com/pt/pt/prices"
+keywords:
+  - "open-data"
+  - "home-service-prices"
+  - "renovation-costs"
+  - "portugal"
+  - "united-kingdom"
+  - "ireland"
+  - "brazil"
+  - "casamova"

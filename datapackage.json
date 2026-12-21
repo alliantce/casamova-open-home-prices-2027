@@ -1,0 +1,420 @@
+{
+  "profile": "tabular-data-package",
+  "name": "casamova-open-home-prices-2027",
+  "title": "casamova Open Home Service Prices (2027)",
+  "description": "Machine-readable open benchmark dataset of 719 home improvement and maintenance service scopes across Portugal (pt-PT, EUR), the United Kingdom (en-GB, GBP), Ireland (en-IE, EUR), and Brazil (pt-BR, BRL), mirrored verbatim from the live casamova Public Price API under CC-BY-4.0.",
+  "version": "1.0.0",
+  "created": "2026-12-21T00:00:00Z",
+  "homepage": "https://casamova.com/en/gb/prices",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "miMOTIVE Unipessoal, Lda. (casamova)",
+      "role": "publisher",
+      "path": "https://casamova.com/pt/pt/prices"
+    }
+  ],
+  "sources": [
+    {
+      "title": "casamova Public Price API Index (v1.0.0)",
+      "path": "https://casamova.com/api/public/prices/index.json"
+    }
+  ],
+  "keywords": [
+    "home-improvement-prices",
+    "renovation-costs",
+    "open-data",
+    "portugal",
+    "united-kingdom",
+    "ireland",
+    "brazil",
+    "casamova",
+    "cc-by-4.0"
+  ],
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "pt_home_service_prices_2027",
+      "title": "Portugal (pt-PT, EUR) Home Service Prices 2027",
+      "path": "data/csv/pt_home_service_prices_2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 146570,
+      "rowCount": 719,
+      "schema": {
+        "fields": [
+          {
+            "name": "market",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 lowercase market code (pt, gb, ie, br)."
+          },
+          {
+            "name": "locale",
+            "type": "string",
+            "description": "BCP 47 locale tag (pt-PT, en-GB, en-IE, pt-BR)."
+          },
+          {
+            "name": "currency",
+            "type": "string",
+            "description": "ISO 4217 currency code (EUR, GBP, BRL)."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Canonical trade category slug."
+          },
+          {
+            "name": "service_slug",
+            "type": "string",
+            "description": "Canonical casamova scope identifier (VAL-*)."
+          },
+          {
+            "name": "service_name",
+            "type": "string",
+            "description": "Human-readable home service scope description."
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Benchmark scope unit and standard reference quantity."
+          },
+          {
+            "name": "min_price",
+            "type": "number",
+            "description": "Lower-band estimated market price in local currency."
+          },
+          {
+            "name": "typical_price",
+            "type": "number",
+            "description": "Mid-band typical estimated market price in local currency."
+          },
+          {
+            "name": "max_price",
+            "type": "number",
+            "description": "Upper-band estimated market price in local currency."
+          },
+          {
+            "name": "license",
+            "type": "string",
+            "description": "SPDX license identifier (CC-BY-4.0)."
+          },
+          {
+            "name": "source_api_url",
+            "type": "string",
+            "format": "uri",
+            "description": "Canonical live casamova public price API endpoint."
+          },
+          {
+            "name": "snapshot_date",
+            "type": "date",
+            "description": "ISO 8601 UTC snapshot date (YYYY-MM-DD)."
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "gb_home_service_prices_2027",
+      "title": "United Kingdom (en-GB, GBP) Home Service Prices 2027",
+      "path": "data/csv/gb_home_service_prices_2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 146915,
+      "rowCount": 719,
+      "schema": {
+        "fields": [
+          {
+            "name": "market",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 lowercase market code (pt, gb, ie, br)."
+          },
+          {
+            "name": "locale",
+            "type": "string",
+            "description": "BCP 47 locale tag (pt-PT, en-GB, en-IE, pt-BR)."
+          },
+          {
+            "name": "currency",
+            "type": "string",
+            "description": "ISO 4217 currency code (EUR, GBP, BRL)."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Canonical trade category slug."
+          },
+          {
+            "name": "service_slug",
+            "type": "string",
+            "description": "Canonical casamova scope identifier (VAL-*)."
+          },
+          {
+            "name": "service_name",
+            "type": "string",
+            "description": "Human-readable home service scope description."
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Benchmark scope unit and standard reference quantity."
+          },
+          {
+            "name": "min_price",
+            "type": "number",
+            "description": "Lower-band estimated market price in local currency."
+          },
+          {
+            "name": "typical_price",
+            "type": "number",
+            "description": "Mid-band typical estimated market price in local currency."
+          },
+          {
+            "name": "max_price",
+            "type": "number",
+            "description": "Upper-band estimated market price in local currency."
+          },
+          {
+            "name": "license",
+            "type": "string",
+            "description": "SPDX license identifier (CC-BY-4.0)."
+          },
+          {
+            "name": "source_api_url",
+            "type": "string",
+            "format": "uri",
+            "description": "Canonical live casamova public price API endpoint."
+          },
+          {
+            "name": "snapshot_date",
+            "type": "date",
+            "description": "ISO 8601 UTC snapshot date (YYYY-MM-DD)."
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "ie_home_service_prices_2027",
+      "title": "Ireland (en-IE, EUR) Home Service Prices 2027",
+      "path": "data/csv/ie_home_service_prices_2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 147108,
+      "rowCount": 719,
+      "schema": {
+        "fields": [
+          {
+            "name": "market",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 lowercase market code (pt, gb, ie, br)."
+          },
+          {
+            "name": "locale",
+            "type": "string",
+            "description": "BCP 47 locale tag (pt-PT, en-GB, en-IE, pt-BR)."
+          },
+          {
+            "name": "currency",
+            "type": "string",
+            "description": "ISO 4217 currency code (EUR, GBP, BRL)."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Canonical trade category slug."
+          },
+          {
+            "name": "service_slug",
+            "type": "string",
+            "description": "Canonical casamova scope identifier (VAL-*)."
+          },
+          {
+            "name": "service_name",
+            "type": "string",
+            "description": "Human-readable home service scope description."
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Benchmark scope unit and standard reference quantity."
+          },
+          {
+            "name": "min_price",
+            "type": "number",
+            "description": "Lower-band estimated market price in local currency."
+          },
+          {
+            "name": "typical_price",
+            "type": "number",
+            "description": "Mid-band typical estimated market price in local currency."
+          },
+          {
+            "name": "max_price",
+            "type": "number",
+            "description": "Upper-band estimated market price in local currency."
+          },
+          {
+            "name": "license",
+            "type": "string",
+            "description": "SPDX license identifier (CC-BY-4.0)."
+          },
+          {
+            "name": "source_api_url",
+            "type": "string",
+            "format": "uri",
+            "description": "Canonical live casamova public price API endpoint."
+          },
+          {
+            "name": "snapshot_date",
+            "type": "date",
+            "description": "ISO 8601 UTC snapshot date (YYYY-MM-DD)."
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "br_home_service_prices_2027",
+      "title": "Brasil (pt-BR, BRL) Home Service Prices 2027",
+      "path": "data/csv/br_home_service_prices_2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 147637,
+      "rowCount": 719,
+      "schema": {
+        "fields": [
+          {
+            "name": "market",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 lowercase market code (pt, gb, ie, br)."
+          },
+          {
+            "name": "locale",
+            "type": "string",
+            "description": "BCP 47 locale tag (pt-PT, en-GB, en-IE, pt-BR)."
+          },
+          {
+            "name": "currency",
+            "type": "string",
+            "description": "ISO 4217 currency code (EUR, GBP, BRL)."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Canonical trade category slug."
+          },
+          {
+            "name": "service_slug",
+            "type": "string",
+            "description": "Canonical casamova scope identifier (VAL-*)."
+          },
+          {
+            "name": "service_name",
+            "type": "string",
+            "description": "Human-readable home service scope description."
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Benchmark scope unit and standard reference quantity."
+          },
+          {
+            "name": "min_price",
+            "type": "number",
+            "description": "Lower-band estimated market price in local currency."
+          },
+          {
+            "name": "typical_price",
+            "type": "number",
+            "description": "Mid-band typical estimated market price in local currency."
+          },
+          {
+            "name": "max_price",
+            "type": "number",
+            "description": "Upper-band estimated market price in local currency."
+          },
+          {
+            "name": "license",
+            "type": "string",
+            "description": "SPDX license identifier (CC-BY-4.0)."
+          },
+          {
+            "name": "source_api_url",
+            "type": "string",
+            "format": "uri",
+            "description": "Canonical live casamova public price API endpoint."
+          },
+          {
+            "name": "snapshot_date",
+            "type": "date",
+            "description": "ISO 8601 UTC snapshot date (YYYY-MM-DD)."
+          }
+        ]
+      }
+    },
+    {
+      "profile": "data-resource",
+      "name": "api_snapshot_index",
+      "title": "Live API Index Snapshot (index.json)",
+      "path": "data/json/index.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1589
+    },
+    {
+      "profile": "data-resource",
+      "name": "api_snapshot_pt",
+      "title": "Live API Market Snapshot (pt.json)",
+      "path": "data/json/pt.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 126649,
+      "rowCount": 719
+    },
+    {
+      "profile": "data-resource",
+      "name": "api_snapshot_gb",
+      "title": "Live API Market Snapshot (gb.json)",
+      "path": "data/json/gb.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 127000,
+      "rowCount": 719
+    },
+    {
+      "profile": "data-resource",
+      "name": "api_snapshot_ie",
+      "title": "Live API Market Snapshot (ie.json)",
+      "path": "data/json/ie.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 127186,
+      "rowCount": 719
+    },
+    {
+      "profile": "data-resource",
+      "name": "api_snapshot_br",
+      "title": "Live API Market Snapshot (br.json)",
+      "path": "data/json/br.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 127714,
+      "rowCount": 719
+    }
+  ]
+}

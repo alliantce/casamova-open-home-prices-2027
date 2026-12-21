@@ -1,0 +1,6487 @@
+{
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Created by casamova (https://casamova.com)",
+  "publisher": "casamova",
+  "canonicalUrl": "https://casamova.com/api/public/prices/pt.json",
+  "market": "pt",
+  "file": "pt",
+  "name": "Portugal",
+  "currency": "EUR",
+  "version": "1.0.0",
+  "jobCount": 719,
+  "pricedCount": 719,
+  "jobs": [
+    {
+      "jobCode": "VAL-EL-ARCH-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 55,
+      "mid": 80,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-EL-ARCH-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 6,
+      "low": 590,
+      "mid": 900,
+      "high": 1370
+    },
+    {
+      "jobCode": "VAL-EL-ARCH-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 190,
+      "mid": 290,
+      "high": 430
+    },
+    {
+      "jobCode": "VAL-EL-ARCH-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 270,
+      "mid": 410,
+      "high": 630
+    },
+    {
+      "jobCode": "VAL-EL-ARCH-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 90,
+      "mid": 130,
+      "high": 180
+    },
+    {
+      "jobCode": "VAL-EL-ARCH-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 2,
+      "low": 50,
+      "mid": 70,
+      "high": 100
+    },
+    {
+      "jobCode": "VAL-EL-ARCH-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 8,
+      "low": 210,
+      "mid": 310,
+      "high": 470
+    },
+    {
+      "jobCode": "VAL-EL-BACK-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 2300,
+      "mid": 3540,
+      "high": 5450
+    },
+    {
+      "jobCode": "VAL-EL-BACK-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 340,
+      "mid": 520,
+      "high": 790
+    },
+    {
+      "jobCode": "VAL-EL-BACK-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 110,
+      "mid": 160,
+      "high": 240
+    },
+    {
+      "jobCode": "VAL-EL-BACK-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 130,
+      "mid": 190,
+      "high": 280
+    },
+    {
+      "jobCode": "VAL-EL-BACK-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 340,
+      "mid": 520,
+      "high": 800
+    },
+    {
+      "jobCode": "VAL-EL-BACK-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 590,
+      "mid": 910,
+      "high": 1410
+    },
+    {
+      "jobCode": "VAL-EL-ELEC-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 95,
+      "mid": 140,
+      "high": 200
+    },
+    {
+      "jobCode": "VAL-EL-ELEC-ASM-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 45,
+      "mid": 65,
+      "high": 95
+    },
+    {
+      "jobCode": "VAL-EL-ELEC-ASM-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 100,
+      "mid": 150,
+      "high": 220
+    },
+    {
+      "jobCode": "VAL-EL-ELEC-ASM-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 120,
+      "mid": 170,
+      "high": 250
+    },
+    {
+      "jobCode": "VAL-EL-ELEC-ASM-05",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 75,
+      "mid": 110,
+      "high": 150
+    },
+    {
+      "jobCode": "VAL-EL-ELEC-DIA-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 75,
+      "mid": 110,
+      "high": 150
+    },
+    {
+      "jobCode": "VAL-EL-ELFA-DIA-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 45,
+      "mid": 65,
+      "high": 95
+    },
+    {
+      "jobCode": "VAL-EL-ELFA-DIA-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 55,
+      "mid": 80,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-EL-ELFA-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 60,
+      "mid": 85,
+      "high": 130
+    },
+    {
+      "jobCode": "VAL-EL-ELFA-RMN-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 85,
+      "mid": 120,
+      "high": 180
+    },
+    {
+      "jobCode": "VAL-EL-ELFA-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 150,
+      "mid": 220,
+      "high": 320
+    },
+    {
+      "jobCode": "VAL-EL-ELFA-RST-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 170,
+      "mid": 240,
+      "high": 350
+    },
+    {
+      "jobCode": "VAL-EL-ELIN-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 270,
+      "mid": 400,
+      "high": 590
+    },
+    {
+      "jobCode": "VAL-EL-ELIN-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 420,
+      "mid": 630,
+      "high": 960
+    },
+    {
+      "jobCode": "VAL-EL-ELIN-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 660,
+      "mid": 980,
+      "high": 1470
+    },
+    {
+      "jobCode": "VAL-EL-ELIN-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 480,
+      "mid": 710,
+      "high": 1050
+    },
+    {
+      "jobCode": "VAL-EL-ELIN-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 540,
+      "mid": 820,
+      "high": 1250
+    },
+    {
+      "jobCode": "VAL-EL-ELIN-PRC-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 40,
+      "low": 2790,
+      "mid": 4110,
+      "high": 6060
+    },
+    {
+      "jobCode": "VAL-EL-ELIN-PRS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 10,
+      "low": 710,
+      "mid": 1050,
+      "high": 1540
+    },
+    {
+      "jobCode": "VAL-EL-OUTD-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 5,
+      "low": 630,
+      "mid": 940,
+      "high": 1390
+    },
+    {
+      "jobCode": "VAL-EL-OUTD-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 90,
+      "mid": 130,
+      "high": 190
+    },
+    {
+      "jobCode": "VAL-EL-OUTD-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 2,
+      "low": 140,
+      "mid": 210,
+      "high": 310
+    },
+    {
+      "jobCode": "VAL-EL-OUTD-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 240,
+      "mid": 360,
+      "high": 540
+    },
+    {
+      "jobCode": "VAL-EL-OUTD-INS-05",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 6,
+      "low": 270,
+      "mid": 400,
+      "high": 610
+    },
+    {
+      "jobCode": "VAL-EL-OUTD-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 85,
+      "mid": 120,
+      "high": 180
+    },
+    {
+      "jobCode": "VAL-EL-OUTD-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 95,
+      "mid": 140,
+      "high": 200
+    },
+    {
+      "jobCode": "VAL-EL-PANE-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 240,
+      "mid": 350,
+      "high": 530
+    },
+    {
+      "jobCode": "VAL-EL-PANE-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 360,
+      "mid": 530,
+      "high": 800
+    },
+    {
+      "jobCode": "VAL-EL-PANE-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 160,
+      "mid": 250,
+      "high": 370
+    },
+    {
+      "jobCode": "VAL-EL-PANE-REF-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 300,
+      "mid": 440,
+      "high": 640
+    },
+    {
+      "jobCode": "VAL-EL-PANE-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 80,
+      "mid": 120,
+      "high": 180
+    },
+    {
+      "jobCode": "VAL-EL-PANE-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 670,
+      "mid": 930,
+      "high": 1290
+    },
+    {
+      "jobCode": "VAL-EL-PANE-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 510,
+      "mid": 770,
+      "high": 1160
+    },
+    {
+      "jobCode": "VAL-EL-REWI-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 45,
+      "mid": 65,
+      "high": 95
+    },
+    {
+      "jobCode": "VAL-EL-REWI-PRC-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 45,
+      "low": 3140,
+      "mid": 4620,
+      "high": 6820
+    },
+    {
+      "jobCode": "VAL-EL-REWI-PRS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 8,
+      "low": 570,
+      "mid": 840,
+      "high": 1240
+    },
+    {
+      "jobCode": "VAL-EL-REWI-REF-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 290,
+      "mid": 430,
+      "high": 640
+    },
+    {
+      "jobCode": "VAL-EL-REWI-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 250,
+      "mid": 370,
+      "high": 550
+    },
+    {
+      "jobCode": "VAL-EL-REWI-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 240,
+      "mid": 350,
+      "high": 520
+    },
+    {
+      "jobCode": "VAL-EL-SOCK-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 2,
+      "low": 120,
+      "mid": 170,
+      "high": 250
+    },
+    {
+      "jobCode": "VAL-EL-SOCK-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 90,
+      "mid": 140,
+      "high": 200
+    },
+    {
+      "jobCode": "VAL-EL-SOCK-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 60,
+      "mid": 85,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-EL-SOCK-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 140,
+      "mid": 200,
+      "high": 310
+    },
+    {
+      "jobCode": "VAL-EL-SOCK-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 45,
+      "mid": 60,
+      "high": 85
+    },
+    {
+      "jobCode": "VAL-EL-SOCK-RPL-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 40,
+      "mid": 60,
+      "high": 90
+    },
+    {
+      "jobCode": "VAL-EL-SOCK-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 30,
+      "low": 460,
+      "mid": 680,
+      "high": 1010
+    },
+    {
+      "jobCode": "VAL-EL-SURG-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 60,
+      "mid": 85,
+      "high": 130
+    },
+    {
+      "jobCode": "VAL-EL-SURG-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 210,
+      "mid": 320,
+      "high": 480
+    },
+    {
+      "jobCode": "VAL-EL-SURG-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 250,
+      "mid": 370,
+      "high": 540
+    },
+    {
+      "jobCode": "VAL-EL-SURG-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 820,
+      "mid": 1250,
+      "high": 1910
+    },
+    {
+      "jobCode": "VAL-EL-SURG-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 70,
+      "mid": 100,
+      "high": 150
+    },
+    {
+      "jobCode": "VAL-EL-SURG-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 110,
+      "mid": 160,
+      "high": 240
+    },
+    {
+      "jobCode": "VAL-HV-AIR-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 35,
+      "mid": 55,
+      "high": 80
+    },
+    {
+      "jobCode": "VAL-HV-AIR-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 660,
+      "mid": 910,
+      "high": 1250
+    },
+    {
+      "jobCode": "VAL-HV-AIR-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 250,
+      "mid": 350,
+      "high": 500
+    },
+    {
+      "jobCode": "VAL-HV-AIR-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1260,
+      "mid": 1960,
+      "high": 3050
+    },
+    {
+      "jobCode": "VAL-HV-AIR-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 2610,
+      "mid": 4090,
+      "high": 6410
+    },
+    {
+      "jobCode": "VAL-HV-AIR-REF-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 220,
+      "mid": 340,
+      "high": 510
+    },
+    {
+      "jobCode": "VAL-HV-AIR-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 660,
+      "mid": 1010,
+      "high": 1550
+    },
+    {
+      "jobCode": "VAL-HV-BOIL-DIA-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 45,
+      "mid": 65,
+      "high": 95
+    },
+    {
+      "jobCode": "VAL-HV-BOIL-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1620,
+      "mid": 2470,
+      "high": 3770
+    },
+    {
+      "jobCode": "VAL-HV-BOIL-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 60,
+      "mid": 85,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-HV-BOIL-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1540,
+      "mid": 2370,
+      "high": 3650
+    },
+    {
+      "jobCode": "VAL-HV-BOIL-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 210,
+      "mid": 310,
+      "high": 480
+    },
+    {
+      "jobCode": "VAL-HV-BOIL-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 120,
+      "mid": 170,
+      "high": 260
+    },
+    {
+      "jobCode": "VAL-HV-DEHU-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 100,
+      "mid": 150,
+      "high": 220
+    },
+    {
+      "jobCode": "VAL-HV-DEHU-ASM-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 100,
+      "mid": 150,
+      "high": 230
+    },
+    {
+      "jobCode": "VAL-HV-DEHU-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 680,
+      "mid": 1070,
+      "high": 1680
+    },
+    {
+      "jobCode": "VAL-HV-DEHU-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 480,
+      "mid": 760,
+      "high": 1190
+    },
+    {
+      "jobCode": "VAL-HV-DEHU-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 95,
+      "mid": 140,
+      "high": 220
+    },
+    {
+      "jobCode": "VAL-HV-DEHU-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 130,
+      "mid": 200,
+      "high": 310
+    },
+    {
+      "jobCode": "VAL-HV-DUCT-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 680,
+      "mid": 1040,
+      "high": 1580
+    },
+    {
+      "jobCode": "VAL-HV-DUCT-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 200,
+      "mid": 300,
+      "high": 450
+    },
+    {
+      "jobCode": "VAL-HV-DUCT-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 150,
+      "mid": 230,
+      "high": 350
+    },
+    {
+      "jobCode": "VAL-HV-DUCT-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 190,
+      "mid": 280,
+      "high": 430
+    },
+    {
+      "jobCode": "VAL-HV-DUCT-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 100,
+      "mid": 150,
+      "high": 220
+    },
+    {
+      "jobCode": "VAL-HV-DUCT-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 15,
+      "low": 180,
+      "mid": 270,
+      "high": 410
+    },
+    {
+      "jobCode": "VAL-HV-HEAT-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 70,
+      "mid": 110,
+      "high": 160
+    },
+    {
+      "jobCode": "VAL-HV-HEAT-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 5180,
+      "mid": 8020,
+      "high": 12400
+    },
+    {
+      "jobCode": "VAL-HV-HEAT-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1520,
+      "mid": 2400,
+      "high": 3790
+    },
+    {
+      "jobCode": "VAL-HV-HEAT-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 3200,
+      "mid": 5070,
+      "high": 8030
+    },
+    {
+      "jobCode": "VAL-HV-HEAT-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 4410,
+      "mid": 6830,
+      "high": 10600
+    },
+    {
+      "jobCode": "VAL-HV-HEAT-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1250,
+      "mid": 1960,
+      "high": 3100
+    },
+    {
+      "jobCode": "VAL-HV-HEPU-DIA-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 50,
+      "mid": 80,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-HV-HEPU-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 85,
+      "mid": 130,
+      "high": 190
+    },
+    {
+      "jobCode": "VAL-HV-HEPU-RMJ-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1010,
+      "mid": 1580,
+      "high": 2460
+    },
+    {
+      "jobCode": "VAL-HV-HEPU-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 180,
+      "mid": 270,
+      "high": 420
+    },
+    {
+      "jobCode": "VAL-HV-HEPU-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 240,
+      "mid": 370,
+      "high": 560
+    },
+    {
+      "jobCode": "VAL-HV-HEPU-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 220,
+      "mid": 340,
+      "high": 530
+    },
+    {
+      "jobCode": "VAL-HV-HERE-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1500,
+      "mid": 2310,
+      "high": 3550
+    },
+    {
+      "jobCode": "VAL-HV-HERE-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 130,
+      "mid": 190,
+      "high": 290
+    },
+    {
+      "jobCode": "VAL-HV-HERE-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 400,
+      "mid": 620,
+      "high": 970
+    },
+    {
+      "jobCode": "VAL-HV-HERE-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 810,
+      "mid": 1250,
+      "high": 1930
+    },
+    {
+      "jobCode": "VAL-HV-HERE-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 95,
+      "mid": 140,
+      "high": 210
+    },
+    {
+      "jobCode": "VAL-HV-HERE-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 95,
+      "mid": 140,
+      "high": 210
+    },
+    {
+      "jobCode": "VAL-HV-HVAC-DIA-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 55,
+      "mid": 80,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-HV-HVAC-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 70,
+      "mid": 100,
+      "high": 150
+    },
+    {
+      "jobCode": "VAL-HV-HVAC-MNT-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 100,
+      "mid": 150,
+      "high": 220
+    },
+    {
+      "jobCode": "VAL-HV-HVAC-RMJ-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 450,
+      "mid": 690,
+      "high": 1050
+    },
+    {
+      "jobCode": "VAL-HV-HVAC-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 95,
+      "mid": 140,
+      "high": 210
+    },
+    {
+      "jobCode": "VAL-HV-HVAC-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 230,
+      "mid": 340,
+      "high": 520
+    },
+    {
+      "jobCode": "VAL-HV-RADI-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 260,
+      "mid": 380,
+      "high": 560
+    },
+    {
+      "jobCode": "VAL-HV-RADI-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 230,
+      "mid": 350,
+      "high": 540
+    },
+    {
+      "jobCode": "VAL-HV-RADI-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 260,
+      "mid": 370,
+      "high": 550
+    },
+    {
+      "jobCode": "VAL-HV-RADI-PRC-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 4560,
+      "mid": 6970,
+      "high": 10600
+    },
+    {
+      "jobCode": "VAL-HV-RADI-REF-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 140,
+      "mid": 200,
+      "high": 290
+    },
+    {
+      "jobCode": "VAL-HV-RADI-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 65,
+      "mid": 90,
+      "high": 130
+    },
+    {
+      "jobCode": "VAL-HV-RADI-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 2,
+      "low": 410,
+      "mid": 610,
+      "high": 890
+    },
+    {
+      "jobCode": "VAL-HV-UNDE-DIA-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 130,
+      "mid": 190,
+      "high": 270
+    },
+    {
+      "jobCode": "VAL-HV-UNDE-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 35,
+      "low": 2180,
+      "mid": 3240,
+      "high": 4810
+    },
+    {
+      "jobCode": "VAL-HV-UNDE-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 8,
+      "low": 460,
+      "mid": 690,
+      "high": 1050
+    },
+    {
+      "jobCode": "VAL-HV-UNDE-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 180,
+      "mid": 270,
+      "high": 390
+    },
+    {
+      "jobCode": "VAL-HV-UNDE-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 110,
+      "mid": 160,
+      "high": 240
+    },
+    {
+      "jobCode": "VAL-HV-UNDE-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 740,
+      "mid": 1140,
+      "high": 1760
+    },
+    {
+      "jobCode": "VAL-LO-ARTI-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 790,
+      "mid": 1100,
+      "high": 1540
+    },
+    {
+      "jobCode": "VAL-LO-ARTI-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 60,
+      "low": 940,
+      "mid": 1410,
+      "high": 2120
+    },
+    {
+      "jobCode": "VAL-LO-ARTI-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 100,
+      "low": 350,
+      "mid": 530,
+      "high": 790
+    },
+    {
+      "jobCode": "VAL-LO-ARTI-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 45,
+      "mid": 70,
+      "high": 100
+    },
+    {
+      "jobCode": "VAL-LO-ARTI-MNT-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 100,
+      "low": 210,
+      "mid": 320,
+      "high": 480
+    },
+    {
+      "jobCode": "VAL-LO-ARTI-MNT-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 50,
+      "low": 100,
+      "mid": 150,
+      "high": 230
+    },
+    {
+      "jobCode": "VAL-LO-ARTI-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 80,
+      "mid": 120,
+      "high": 180
+    },
+    {
+      "jobCode": "VAL-LO-BIOC-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 12,
+      "low": 8430,
+      "mid": 13100,
+      "high": 20300
+    },
+    {
+      "jobCode": "VAL-LO-BIOC-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 12,
+      "low": 1630,
+      "mid": 2460,
+      "high": 3710
+    },
+    {
+      "jobCode": "VAL-LO-BIOC-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 12,
+      "low": 2010,
+      "mid": 3090,
+      "high": 4760
+    },
+    {
+      "jobCode": "VAL-LO-BIOC-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 9,
+      "low": 930,
+      "mid": 1440,
+      "high": 2250
+    },
+    {
+      "jobCode": "VAL-LO-BIOC-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 85,
+      "mid": 120,
+      "high": 180
+    },
+    {
+      "jobCode": "VAL-LO-BIOC-PRC-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 3,
+      "low": 2010,
+      "mid": 3060,
+      "high": 4670
+    },
+    {
+      "jobCode": "VAL-LO-BIOC-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 270,
+      "mid": 420,
+      "high": 640
+    },
+    {
+      "jobCode": "VAL-LO-DECK-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 1710,
+      "mid": 2540,
+      "high": 3790
+    },
+    {
+      "jobCode": "VAL-LO-DECK-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 2500,
+      "mid": 3800,
+      "high": 5780
+    },
+    {
+      "jobCode": "VAL-LO-DECK-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 240,
+      "mid": 360,
+      "high": 540
+    },
+    {
+      "jobCode": "VAL-LO-DECK-REF-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 220,
+      "mid": 320,
+      "high": 460
+    },
+    {
+      "jobCode": "VAL-LO-DECK-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 150,
+      "mid": 230,
+      "high": 340
+    },
+    {
+      "jobCode": "VAL-LO-DECK-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 260,
+      "mid": 390,
+      "high": 570
+    },
+    {
+      "jobCode": "VAL-LO-FENC-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 1340,
+      "mid": 2030,
+      "high": 3080
+    },
+    {
+      "jobCode": "VAL-LO-FENC-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 220,
+      "mid": 330,
+      "high": 510
+    },
+    {
+      "jobCode": "VAL-LO-FENC-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 30,
+      "low": 500,
+      "mid": 750,
+      "high": 1140
+    },
+    {
+      "jobCode": "VAL-LO-FENC-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 720,
+      "mid": 1130,
+      "high": 1770
+    },
+    {
+      "jobCode": "VAL-LO-FENC-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 130,
+      "mid": 200,
+      "high": 290
+    },
+    {
+      "jobCode": "VAL-LO-FENC-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 110,
+      "mid": 160,
+      "high": 240
+    },
+    {
+      "jobCode": "VAL-LO-FENC-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 1500,
+      "mid": 2270,
+      "high": 3430
+    },
+    {
+      "jobCode": "VAL-LO-GARD-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 3,
+      "low": 75,
+      "mid": 110,
+      "high": 170
+    },
+    {
+      "jobCode": "VAL-LO-GARD-MNT-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 6,
+      "low": 140,
+      "mid": 210,
+      "high": 320
+    },
+    {
+      "jobCode": "VAL-LO-GARD-MNT-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 110,
+      "mid": 160,
+      "high": 240
+    },
+    {
+      "jobCode": "VAL-LO-GARD-MNT-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 500,
+      "low": 170,
+      "mid": 250,
+      "high": 380
+    },
+    {
+      "jobCode": "VAL-LO-GARD-MNT-05",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 160,
+      "mid": 240,
+      "high": 360
+    },
+    {
+      "jobCode": "VAL-LO-GARD-MNT-06",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 3,
+      "low": 80,
+      "mid": 120,
+      "high": 180
+    },
+    {
+      "jobCode": "VAL-LO-HARD-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 1030,
+      "mid": 1450,
+      "high": 2040
+    },
+    {
+      "jobCode": "VAL-LO-HARD-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 25,
+      "low": 2490,
+      "mid": 3800,
+      "high": 5790
+    },
+    {
+      "jobCode": "VAL-LO-HARD-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 40,
+      "low": 3340,
+      "mid": 5060,
+      "high": 7660
+    },
+    {
+      "jobCode": "VAL-LO-HARD-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 10,
+      "low": 410,
+      "mid": 620,
+      "high": 940
+    },
+    {
+      "jobCode": "VAL-LO-HARD-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 40,
+      "low": 190,
+      "mid": 290,
+      "high": 440
+    },
+    {
+      "jobCode": "VAL-LO-HARD-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 180,
+      "mid": 270,
+      "high": 410
+    },
+    {
+      "jobCode": "VAL-LO-IRRI-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1180,
+      "mid": 1670,
+      "high": 2380
+    },
+    {
+      "jobCode": "VAL-LO-IRRI-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 150,
+      "low": 1530,
+      "mid": 2320,
+      "high": 3520
+    },
+    {
+      "jobCode": "VAL-LO-IRRI-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 140,
+      "mid": 210,
+      "high": 310
+    },
+    {
+      "jobCode": "VAL-LO-IRRI-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 150,
+      "mid": 230,
+      "high": 360
+    },
+    {
+      "jobCode": "VAL-LO-IRRI-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 50,
+      "mid": 75,
+      "high": 110
+    },
+    {
+      "jobCode": "VAL-LO-IRRI-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 65,
+      "mid": 95,
+      "high": 140
+    },
+    {
+      "jobCode": "VAL-LO-IRRI-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 190,
+      "mid": 290,
+      "high": 460
+    },
+    {
+      "jobCode": "VAL-LO-LACO-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 690,
+      "mid": 1080,
+      "high": 1670
+    },
+    {
+      "jobCode": "VAL-LO-LACO-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 30,
+      "low": 470,
+      "mid": 720,
+      "high": 1090
+    },
+    {
+      "jobCode": "VAL-LO-LACO-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 10,
+      "low": 260,
+      "mid": 400,
+      "high": 620
+    },
+    {
+      "jobCode": "VAL-LO-LACO-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 130,
+      "mid": 200,
+      "high": 300
+    },
+    {
+      "jobCode": "VAL-LO-LACO-PRC-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 60,
+      "low": 5250,
+      "mid": 7910,
+      "high": 11900
+    },
+    {
+      "jobCode": "VAL-LO-LACO-PRS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 10,
+      "low": 590,
+      "mid": 890,
+      "high": 1350
+    },
+    {
+      "jobCode": "VAL-LO-LACO-PRS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 50,
+      "low": 360,
+      "mid": 550,
+      "high": 840
+    },
+    {
+      "jobCode": "VAL-LO-LAND-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 470,
+      "mid": 700,
+      "high": 1060
+    },
+    {
+      "jobCode": "VAL-LO-LAND-ASM-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 55,
+      "mid": 85,
+      "high": 130
+    },
+    {
+      "jobCode": "VAL-LO-LAND-ASM-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 170,
+      "mid": 260,
+      "high": 400
+    },
+    {
+      "jobCode": "VAL-LO-LAND-ASM-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 110,
+      "mid": 170,
+      "high": 250
+    },
+    {
+      "jobCode": "VAL-LO-LAND-ASM-05",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 240,
+      "mid": 360,
+      "high": 540
+    },
+    {
+      "jobCode": "VAL-LO-TREE-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 40,
+      "mid": 60,
+      "high": 90
+    },
+    {
+      "jobCode": "VAL-LO-TREE-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 100,
+      "mid": 160,
+      "high": 230
+    },
+    {
+      "jobCode": "VAL-LO-TREE-RMJ-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 490,
+      "mid": 740,
+      "high": 1120
+    },
+    {
+      "jobCode": "VAL-LO-TREE-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 140,
+      "mid": 220,
+      "high": 340
+    },
+    {
+      "jobCode": "VAL-LO-TREE-RMN-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 130,
+      "mid": 190,
+      "high": 280
+    },
+    {
+      "jobCode": "VAL-LO-TREE-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 360,
+      "mid": 550,
+      "high": 830
+    },
+    {
+      "jobCode": "VAL-LO-TREE-RST-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 15,
+      "low": 300,
+      "mid": 440,
+      "high": 660
+    },
+    {
+      "jobCode": "VAL-OH-APPL-DIA-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 35,
+      "mid": 50,
+      "high": 75
+    },
+    {
+      "jobCode": "VAL-OH-APPL-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 65,
+      "mid": 95,
+      "high": 150
+    },
+    {
+      "jobCode": "VAL-OH-APPL-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 65,
+      "mid": 100,
+      "high": 150
+    },
+    {
+      "jobCode": "VAL-OH-APPL-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 40,
+      "mid": 60,
+      "high": 90
+    },
+    {
+      "jobCode": "VAL-OH-APPL-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 65,
+      "mid": 95,
+      "high": 140
+    },
+    {
+      "jobCode": "VAL-OH-APPL-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 110,
+      "mid": 160,
+      "high": 240
+    },
+    {
+      "jobCode": "VAL-OH-CARP-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 35,
+      "low": 100,
+      "mid": 150,
+      "high": 230
+    },
+    {
+      "jobCode": "VAL-OH-CARP-MNT-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 40,
+      "mid": 60,
+      "high": 85
+    },
+    {
+      "jobCode": "VAL-OH-CARP-MNT-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 25,
+      "mid": 40,
+      "high": 60
+    },
+    {
+      "jobCode": "VAL-OH-CARP-MNT-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 6,
+      "low": 65,
+      "mid": 100,
+      "high": 150
+    },
+    {
+      "jobCode": "VAL-OH-CARP-MNT-05",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 4,
+      "low": 45,
+      "mid": 65,
+      "high": 95
+    },
+    {
+      "jobCode": "VAL-OH-CARP-MNT-06",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 4,
+      "low": 35,
+      "mid": 50,
+      "high": 75
+    },
+    {
+      "jobCode": "VAL-OH-DEEP-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 75,
+      "low": 210,
+      "mid": 320,
+      "high": 480
+    },
+    {
+      "jobCode": "VAL-OH-DEEP-MNT-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 75,
+      "low": 250,
+      "mid": 380,
+      "high": 570
+    },
+    {
+      "jobCode": "VAL-OH-DEEP-MNT-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 35,
+      "mid": 55,
+      "high": 80
+    },
+    {
+      "jobCode": "VAL-OH-DEEP-MNT-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 55,
+      "mid": 80,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-OH-DEEP-MNT-05",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 80,
+      "mid": 120,
+      "high": 190
+    },
+    {
+      "jobCode": "VAL-OH-DEEP-MNT-06",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 30,
+      "mid": 45,
+      "high": 70
+    },
+    {
+      "jobCode": "VAL-OH-DEEP-MNT-07",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 15,
+      "low": 70,
+      "mid": 100,
+      "high": 150
+    },
+    {
+      "jobCode": "VAL-OH-FURN-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 2,
+      "low": 60,
+      "mid": 90,
+      "high": 140
+    },
+    {
+      "jobCode": "VAL-OH-FURN-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 65,
+      "mid": 100,
+      "high": 150
+    },
+    {
+      "jobCode": "VAL-OH-FURN-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 3,
+      "low": 45,
+      "mid": 65,
+      "high": 100
+    },
+    {
+      "jobCode": "VAL-OH-FURN-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 3,
+      "low": 85,
+      "mid": 130,
+      "high": 200
+    },
+    {
+      "jobCode": "VAL-OH-FURN-INS-05",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 65,
+      "mid": 100,
+      "high": 150
+    },
+    {
+      "jobCode": "VAL-OH-FURN-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 45,
+      "mid": 65,
+      "high": 100
+    },
+    {
+      "jobCode": "VAL-OH-HAND-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 60,
+      "mid": 90,
+      "high": 140
+    },
+    {
+      "jobCode": "VAL-OH-HAND-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 60,
+      "mid": 90,
+      "high": 130
+    },
+    {
+      "jobCode": "VAL-OH-HAND-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 40,
+      "mid": 55,
+      "high": 85
+    },
+    {
+      "jobCode": "VAL-OH-HAND-RMN-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 50,
+      "mid": 80,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-OH-HAND-RMN-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 50,
+      "mid": 75,
+      "high": 110
+    },
+    {
+      "jobCode": "VAL-OH-HAND-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 60,
+      "mid": 90,
+      "high": 140
+    },
+    {
+      "jobCode": "VAL-OH-HAND-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 100,
+      "mid": 150,
+      "high": 230
+    },
+    {
+      "jobCode": "VAL-OH-HOUS-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 3,
+      "low": 55,
+      "mid": 80,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-OH-HOUS-MNT-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 5,
+      "low": 80,
+      "mid": 120,
+      "high": 190
+    },
+    {
+      "jobCode": "VAL-OH-HOUS-MNT-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 2,
+      "low": 35,
+      "mid": 55,
+      "high": 85
+    },
+    {
+      "jobCode": "VAL-OH-HOUS-MNT-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 45,
+      "mid": 70,
+      "high": 110
+    },
+    {
+      "jobCode": "VAL-OH-HOUS-MNT-05",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 4,
+      "low": 60,
+      "mid": 95,
+      "high": 140
+    },
+    {
+      "jobCode": "VAL-OH-HOUS-MNT-06",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 50,
+      "low": 100,
+      "mid": 150,
+      "high": 230
+    },
+    {
+      "jobCode": "VAL-OH-PEST-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 40,
+      "mid": 60,
+      "high": 95
+    },
+    {
+      "jobCode": "VAL-OH-PEST-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 10,
+      "low": 140,
+      "mid": 210,
+      "high": 310
+    },
+    {
+      "jobCode": "VAL-OH-PEST-RMJ-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 40,
+      "low": 400,
+      "mid": 610,
+      "high": 910
+    },
+    {
+      "jobCode": "VAL-OH-PEST-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 60,
+      "mid": 90,
+      "high": 130
+    },
+    {
+      "jobCode": "VAL-OH-PEST-RST-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 85,
+      "mid": 120,
+      "high": 190
+    },
+    {
+      "jobCode": "VAL-OH-PEST-RST-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 150,
+      "mid": 230,
+      "high": 340
+    },
+    {
+      "jobCode": "VAL-OH-PEST-RST-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 130,
+      "mid": 200,
+      "high": 300
+    },
+    {
+      "jobCode": "VAL-OH-REMO-PRS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 440,
+      "mid": 640,
+      "high": 950
+    },
+    {
+      "jobCode": "VAL-OH-REMO-PRS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 3,
+      "low": 90,
+      "mid": 130,
+      "high": 190
+    },
+    {
+      "jobCode": "VAL-OH-REMO-PRS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 260,
+      "mid": 390,
+      "high": 570
+    },
+    {
+      "jobCode": "VAL-OH-REMO-PRS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 10,
+      "low": 150,
+      "mid": 220,
+      "high": 340
+    },
+    {
+      "jobCode": "VAL-OH-REMO-PRS-05",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 110,
+      "mid": 170,
+      "high": 250
+    },
+    {
+      "jobCode": "VAL-OH-REMO-PRS-06",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 2,
+      "low": 110,
+      "mid": 170,
+      "high": 260
+    },
+    {
+      "jobCode": "VAL-OH-RUBB-PRC-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 810,
+      "mid": 1250,
+      "high": 1920
+    },
+    {
+      "jobCode": "VAL-OH-RUBB-PRS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 4,
+      "low": 170,
+      "mid": 260,
+      "high": 390
+    },
+    {
+      "jobCode": "VAL-OH-RUBB-PRS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 4,
+      "low": 130,
+      "mid": 200,
+      "high": 300
+    },
+    {
+      "jobCode": "VAL-OH-RUBB-PRS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 45,
+      "mid": 65,
+      "high": 100
+    },
+    {
+      "jobCode": "VAL-OH-RUBB-PRS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 3,
+      "low": 180,
+      "mid": 270,
+      "high": 420
+    },
+    {
+      "jobCode": "VAL-OH-RUBB-PRS-05",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 110,
+      "mid": 180,
+      "high": 270
+    },
+    {
+      "jobCode": "VAL-OH-UPHO-REF-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 270,
+      "mid": 400,
+      "high": 600
+    },
+    {
+      "jobCode": "VAL-OH-UPHO-REF-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 640,
+      "mid": 940,
+      "high": 1390
+    },
+    {
+      "jobCode": "VAL-OH-UPHO-REF-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 4,
+      "low": 150,
+      "mid": 210,
+      "high": 310
+    },
+    {
+      "jobCode": "VAL-OH-UPHO-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 45,
+      "mid": 65,
+      "high": 95
+    },
+    {
+      "jobCode": "VAL-OH-WICL-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 12,
+      "low": 50,
+      "mid": 70,
+      "high": 110
+    },
+    {
+      "jobCode": "VAL-OH-WICL-MNT-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 12,
+      "low": 65,
+      "mid": 95,
+      "high": 140
+    },
+    {
+      "jobCode": "VAL-OH-WICL-MNT-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 55,
+      "mid": 85,
+      "high": 130
+    },
+    {
+      "jobCode": "VAL-OH-WICL-MNT-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 8,
+      "low": 35,
+      "mid": 50,
+      "high": 75
+    },
+    {
+      "jobCode": "VAL-OH-WICL-MNT-05",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 6,
+      "low": 40,
+      "mid": 60,
+      "high": 90
+    },
+    {
+      "jobCode": "VAL-OH-WICL-MNT-06",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 8,
+      "low": 65,
+      "mid": 95,
+      "high": 140
+    },
+    {
+      "jobCode": "VAL-PL-BATH-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 590,
+      "mid": 880,
+      "high": 1300
+    },
+    {
+      "jobCode": "VAL-PL-BATH-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 270,
+      "mid": 410,
+      "high": 630
+    },
+    {
+      "jobCode": "VAL-PL-BATH-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 450,
+      "mid": 690,
+      "high": 1070
+    },
+    {
+      "jobCode": "VAL-PL-BATH-PRC-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 940,
+      "mid": 1400,
+      "high": 2070
+    },
+    {
+      "jobCode": "VAL-PL-BATH-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 230,
+      "mid": 320,
+      "high": 440
+    },
+    {
+      "jobCode": "VAL-PL-BATH-RPL-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 410,
+      "mid": 630,
+      "high": 960
+    },
+    {
+      "jobCode": "VAL-PL-BATH-RPL-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 85,
+      "mid": 130,
+      "high": 190
+    },
+    {
+      "jobCode": "VAL-PL-DRAI-DIA-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 160,
+      "mid": 240,
+      "high": 370
+    },
+    {
+      "jobCode": "VAL-PL-DRAI-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 290,
+      "mid": 430,
+      "high": 630
+    },
+    {
+      "jobCode": "VAL-PL-DRAI-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 190,
+      "mid": 290,
+      "high": 430
+    },
+    {
+      "jobCode": "VAL-PL-DRAI-MNT-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 100,
+      "mid": 150,
+      "high": 220
+    },
+    {
+      "jobCode": "VAL-PL-DRAI-RMJ-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 810,
+      "mid": 1190,
+      "high": 1760
+    },
+    {
+      "jobCode": "VAL-PL-DRAI-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 130,
+      "mid": 190,
+      "high": 270
+    },
+    {
+      "jobCode": "VAL-PL-DRAI-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 80,
+      "mid": 120,
+      "high": 180
+    },
+    {
+      "jobCode": "VAL-PL-EMER-DIA-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 55,
+      "mid": 80,
+      "high": 110
+    },
+    {
+      "jobCode": "VAL-PL-EMER-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 50,
+      "mid": 70,
+      "high": 100
+    },
+    {
+      "jobCode": "VAL-PL-EMER-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 100,
+      "mid": 150,
+      "high": 210
+    },
+    {
+      "jobCode": "VAL-PL-EMER-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 110,
+      "mid": 160,
+      "high": 230
+    },
+    {
+      "jobCode": "VAL-PL-EMER-RST-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 100,
+      "mid": 150,
+      "high": 220
+    },
+    {
+      "jobCode": "VAL-PL-FILT-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 560,
+      "mid": 840,
+      "high": 1270
+    },
+    {
+      "jobCode": "VAL-PL-FILT-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 170,
+      "mid": 260,
+      "high": 400
+    },
+    {
+      "jobCode": "VAL-PL-FILT-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 280,
+      "mid": 430,
+      "high": 670
+    },
+    {
+      "jobCode": "VAL-PL-FILT-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 280,
+      "mid": 420,
+      "high": 650
+    },
+    {
+      "jobCode": "VAL-PL-FILT-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 75,
+      "mid": 110,
+      "high": 170
+    },
+    {
+      "jobCode": "VAL-PL-FILT-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 100,
+      "mid": 160,
+      "high": 240
+    },
+    {
+      "jobCode": "VAL-PL-HOT-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1820,
+      "mid": 2500,
+      "high": 3440
+    },
+    {
+      "jobCode": "VAL-PL-HOT-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 760,
+      "mid": 1140,
+      "high": 1720
+    },
+    {
+      "jobCode": "VAL-PL-HOT-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 70,
+      "mid": 100,
+      "high": 140
+    },
+    {
+      "jobCode": "VAL-PL-HOT-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 100,
+      "mid": 150,
+      "high": 220
+    },
+    {
+      "jobCode": "VAL-PL-HOT-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 250,
+      "mid": 360,
+      "high": 540
+    },
+    {
+      "jobCode": "VAL-PL-HOT-RPL-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 440,
+      "mid": 680,
+      "high": 1050
+    },
+    {
+      "jobCode": "VAL-PL-HOT-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 110,
+      "mid": 160,
+      "high": 240
+    },
+    {
+      "jobCode": "VAL-PL-LEAK-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 80,
+      "mid": 120,
+      "high": 170
+    },
+    {
+      "jobCode": "VAL-PL-LEAK-DIA-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 180,
+      "mid": 270,
+      "high": 400
+    },
+    {
+      "jobCode": "VAL-PL-LEAK-DIA-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 70,
+      "mid": 100,
+      "high": 140
+    },
+    {
+      "jobCode": "VAL-PL-LEAK-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 270,
+      "mid": 410,
+      "high": 630
+    },
+    {
+      "jobCode": "VAL-PL-LEAK-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 170,
+      "mid": 250,
+      "high": 370
+    },
+    {
+      "jobCode": "VAL-PL-LEAK-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 90,
+      "mid": 120,
+      "high": 170
+    },
+    {
+      "jobCode": "VAL-PL-PIPE-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 75,
+      "mid": 110,
+      "high": 170
+    },
+    {
+      "jobCode": "VAL-PL-PIPE-PRS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 140,
+      "mid": 210,
+      "high": 310
+    },
+    {
+      "jobCode": "VAL-PL-PIPE-PRS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 380,
+      "mid": 560,
+      "high": 830
+    },
+    {
+      "jobCode": "VAL-PL-PIPE-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 80,
+      "mid": 120,
+      "high": 170
+    },
+    {
+      "jobCode": "VAL-PL-PIPE-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 15,
+      "low": 630,
+      "mid": 930,
+      "high": 1360
+    },
+    {
+      "jobCode": "VAL-PL-PIPE-RPL-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 10,
+      "low": 430,
+      "mid": 620,
+      "high": 900
+    },
+    {
+      "jobCode": "VAL-PL-PRES-DIA-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 45,
+      "mid": 65,
+      "high": 95
+    },
+    {
+      "jobCode": "VAL-PL-PRES-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 670,
+      "mid": 1020,
+      "high": 1540
+    },
+    {
+      "jobCode": "VAL-PL-PRES-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 120,
+      "mid": 180,
+      "high": 260
+    },
+    {
+      "jobCode": "VAL-PL-PRES-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 50,
+      "mid": 75,
+      "high": 110
+    },
+    {
+      "jobCode": "VAL-PL-PRES-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 560,
+      "mid": 850,
+      "high": 1290
+    },
+    {
+      "jobCode": "VAL-PL-PRES-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 130,
+      "mid": 190,
+      "high": 290
+    },
+    {
+      "jobCode": "VAL-PL-SANI-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 170,
+      "mid": 250,
+      "high": 380
+    },
+    {
+      "jobCode": "VAL-PL-SANI-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 55,
+      "mid": 80,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-PL-SANI-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 180,
+      "mid": 270,
+      "high": 420
+    },
+    {
+      "jobCode": "VAL-PL-SANI-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 55,
+      "mid": 75,
+      "high": 110
+    },
+    {
+      "jobCode": "VAL-PL-SANI-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 60,
+      "mid": 80,
+      "high": 110
+    },
+    {
+      "jobCode": "VAL-PL-SANI-RPL-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 120,
+      "mid": 160,
+      "high": 220
+    },
+    {
+      "jobCode": "VAL-PL-SANI-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 85,
+      "mid": 130,
+      "high": 180
+    },
+    {
+      "jobCode": "VAL-PL-SEPT-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 80,
+      "mid": 120,
+      "high": 170
+    },
+    {
+      "jobCode": "VAL-PL-SEPT-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 2440,
+      "mid": 3670,
+      "high": 5530
+    },
+    {
+      "jobCode": "VAL-PL-SEPT-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 200,
+      "mid": 300,
+      "high": 460
+    },
+    {
+      "jobCode": "VAL-PL-SEPT-PRS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 540,
+      "mid": 790,
+      "high": 1160
+    },
+    {
+      "jobCode": "VAL-PL-SEPT-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 340,
+      "mid": 520,
+      "high": 800
+    },
+    {
+      "jobCode": "VAL-PL-SEPT-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 610,
+      "mid": 900,
+      "high": 1340
+    },
+    {
+      "jobCode": "VAL-PS-CONC-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 70,
+      "mid": 100,
+      "high": 160
+    },
+    {
+      "jobCode": "VAL-PS-CONC-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 12500,
+      "mid": 19600,
+      "high": 30800
+    },
+    {
+      "jobCode": "VAL-PS-CONC-PRC-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 32,
+      "low": 26600,
+      "mid": 40700,
+      "high": 62400
+    },
+    {
+      "jobCode": "VAL-PS-CONC-PRS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1970,
+      "mid": 3060,
+      "high": 4740
+    },
+    {
+      "jobCode": "VAL-PS-CONC-PRS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 30,
+      "low": 1270,
+      "mid": 1950,
+      "high": 2990
+    },
+    {
+      "jobCode": "VAL-PS-CONC-PRS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 2730,
+      "mid": 4150,
+      "high": 6290
+    },
+    {
+      "jobCode": "VAL-PS-CONC-PRS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 3330,
+      "mid": 5250,
+      "high": 8300
+    },
+    {
+      "jobCode": "VAL-PS-HOTU-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 3410,
+      "mid": 5360,
+      "high": 8420
+    },
+    {
+      "jobCode": "VAL-PS-HOTU-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 580,
+      "mid": 870,
+      "high": 1310
+    },
+    {
+      "jobCode": "VAL-PS-HOTU-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 300,
+      "mid": 460,
+      "high": 710
+    },
+    {
+      "jobCode": "VAL-PS-HOTU-PRS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 480,
+      "mid": 730,
+      "high": 1110
+    },
+    {
+      "jobCode": "VAL-PS-HOTU-PRS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 190,
+      "mid": 300,
+      "high": 450
+    },
+    {
+      "jobCode": "VAL-PS-HOTU-PRS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1120,
+      "mid": 1720,
+      "high": 2660
+    },
+    {
+      "jobCode": "VAL-PS-HTUB-DIA-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 40,
+      "mid": 65,
+      "high": 95
+    },
+    {
+      "jobCode": "VAL-PS-HTUB-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 110,
+      "mid": 170,
+      "high": 250
+    },
+    {
+      "jobCode": "VAL-PS-HTUB-MNT-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 50,
+      "mid": 75,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-PS-HTUB-MNT-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 85,
+      "mid": 120,
+      "high": 190
+    },
+    {
+      "jobCode": "VAL-PS-HTUB-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 230,
+      "mid": 350,
+      "high": 550
+    },
+    {
+      "jobCode": "VAL-PS-HTUB-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 370,
+      "mid": 590,
+      "high": 930
+    },
+    {
+      "jobCode": "VAL-PS-HTUB-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 140,
+      "mid": 210,
+      "high": 320
+    },
+    {
+      "jobCode": "VAL-PS-POCO-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1830,
+      "mid": 2840,
+      "high": 4410
+    },
+    {
+      "jobCode": "VAL-PS-POCO-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 510,
+      "mid": 800,
+      "high": 1260
+    },
+    {
+      "jobCode": "VAL-PS-POCO-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 350,
+      "mid": 550,
+      "high": 860
+    },
+    {
+      "jobCode": "VAL-PS-POCO-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 7660,
+      "mid": 12300,
+      "high": 19700
+    },
+    {
+      "jobCode": "VAL-PS-POCO-INS-05",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 380,
+      "mid": 610,
+      "high": 960
+    },
+    {
+      "jobCode": "VAL-PS-POCO-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 70,
+      "mid": 100,
+      "high": 160
+    },
+    {
+      "jobCode": "VAL-PS-POCO-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 190,
+      "mid": 300,
+      "high": 460
+    },
+    {
+      "jobCode": "VAL-PS-POHE-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 2270,
+      "mid": 3560,
+      "high": 5590
+    },
+    {
+      "jobCode": "VAL-PS-POHE-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1040,
+      "mid": 1620,
+      "high": 2530
+    },
+    {
+      "jobCode": "VAL-PS-POHE-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 730,
+      "mid": 1140,
+      "high": 1780
+    },
+    {
+      "jobCode": "VAL-PS-POHE-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 70,
+      "mid": 100,
+      "high": 160
+    },
+    {
+      "jobCode": "VAL-PS-POHE-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1620,
+      "mid": 2580,
+      "high": 4110
+    },
+    {
+      "jobCode": "VAL-PS-POHE-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 270,
+      "mid": 420,
+      "high": 650
+    },
+    {
+      "jobCode": "VAL-PS-POLE-DIA-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 230,
+      "mid": 350,
+      "high": 540
+    },
+    {
+      "jobCode": "VAL-PS-POLE-RMJ-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 770,
+      "mid": 1160,
+      "high": 1750
+    },
+    {
+      "jobCode": "VAL-PS-POLE-RMJ-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 680,
+      "mid": 1030,
+      "high": 1560
+    },
+    {
+      "jobCode": "VAL-PS-POLE-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 100,
+      "mid": 150,
+      "high": 230
+    },
+    {
+      "jobCode": "VAL-PS-POLE-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 280,
+      "mid": 420,
+      "high": 630
+    },
+    {
+      "jobCode": "VAL-PS-POLE-RST-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 130,
+      "mid": 200,
+      "high": 300
+    },
+    {
+      "jobCode": "VAL-PS-POLI-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 930,
+      "mid": 1440,
+      "high": 2210
+    },
+    {
+      "jobCode": "VAL-PS-POLI-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 470,
+      "mid": 740,
+      "high": 1140
+    },
+    {
+      "jobCode": "VAL-PS-POLI-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 95,
+      "mid": 140,
+      "high": 210
+    },
+    {
+      "jobCode": "VAL-PS-POLI-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 230,
+      "mid": 350,
+      "high": 550
+    },
+    {
+      "jobCode": "VAL-PS-POLI-RPL-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 360,
+      "mid": 560,
+      "high": 880
+    },
+    {
+      "jobCode": "VAL-PS-POLI-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 290,
+      "mid": 450,
+      "high": 700
+    },
+    {
+      "jobCode": "VAL-PS-POMA-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 65,
+      "mid": 95,
+      "high": 150
+    },
+    {
+      "jobCode": "VAL-PS-POMA-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 100,
+      "mid": 140,
+      "high": 200
+    },
+    {
+      "jobCode": "VAL-PS-POMA-MNT-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 190,
+      "mid": 290,
+      "high": 440
+    },
+    {
+      "jobCode": "VAL-PS-POMA-MNT-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 130,
+      "mid": 190,
+      "high": 290
+    },
+    {
+      "jobCode": "VAL-PS-POMA-MNT-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 150,
+      "mid": 220,
+      "high": 330
+    },
+    {
+      "jobCode": "VAL-PS-POMA-MNT-05",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 280,
+      "mid": 420,
+      "high": 620
+    },
+    {
+      "jobCode": "VAL-PS-POMA-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 250,
+      "mid": 370,
+      "high": 560
+    },
+    {
+      "jobCode": "VAL-PS-POOL-REF-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 60,
+      "low": 5410,
+      "mid": 8180,
+      "high": 12400
+    },
+    {
+      "jobCode": "VAL-PS-POOL-REF-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 24,
+      "low": 1420,
+      "mid": 2170,
+      "high": 3310
+    },
+    {
+      "jobCode": "VAL-PS-POOL-REF-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 60,
+      "low": 760,
+      "mid": 1160,
+      "high": 1770
+    },
+    {
+      "jobCode": "VAL-PS-POOL-REF-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 60,
+      "low": 1440,
+      "mid": 2250,
+      "high": 3530
+    },
+    {
+      "jobCode": "VAL-PS-POOL-REF-05",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 24,
+      "low": 760,
+      "mid": 1150,
+      "high": 1750
+    },
+    {
+      "jobCode": "VAL-PS-POOL-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 35,
+      "low": 1550,
+      "mid": 2220,
+      "high": 3170
+    },
+    {
+      "jobCode": "VAL-PS-POOL-RPL-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 520,
+      "mid": 790,
+      "high": 1220
+    },
+    {
+      "jobCode": "VAL-PS-SALT-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 780,
+      "mid": 1230,
+      "high": 1950
+    },
+    {
+      "jobCode": "VAL-PS-SALT-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 180,
+      "mid": 270,
+      "high": 410
+    },
+    {
+      "jobCode": "VAL-PS-SALT-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 110,
+      "mid": 160,
+      "high": 240
+    },
+    {
+      "jobCode": "VAL-PS-SALT-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 350,
+      "mid": 490,
+      "high": 670
+    },
+    {
+      "jobCode": "VAL-PS-SALT-RPL-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 490,
+      "mid": 770,
+      "high": 1190
+    },
+    {
+      "jobCode": "VAL-PS-SALT-RPL-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 270,
+      "mid": 430,
+      "high": 670
+    },
+    {
+      "jobCode": "VAL-PS-SALT-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 620,
+      "mid": 990,
+      "high": 1560
+    },
+    {
+      "jobCode": "VAL-RF-CHIM-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 130,
+      "mid": 200,
+      "high": 300
+    },
+    {
+      "jobCode": "VAL-RF-CHIM-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 620,
+      "mid": 940,
+      "high": 1440
+    },
+    {
+      "jobCode": "VAL-RF-CHIM-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 50,
+      "mid": 70,
+      "high": 110
+    },
+    {
+      "jobCode": "VAL-RF-CHIM-PRS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 610,
+      "mid": 910,
+      "high": 1370
+    },
+    {
+      "jobCode": "VAL-RF-CHIM-RMJ-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 810,
+      "mid": 1220,
+      "high": 1840
+    },
+    {
+      "jobCode": "VAL-RF-CHIM-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 210,
+      "mid": 320,
+      "high": 480
+    },
+    {
+      "jobCode": "VAL-RF-CHIM-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 200,
+      "mid": 300,
+      "high": 460
+    },
+    {
+      "jobCode": "VAL-RF-FASC-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 18,
+      "low": 360,
+      "mid": 540,
+      "high": 820
+    },
+    {
+      "jobCode": "VAL-RF-FASC-REF-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 18,
+      "low": 230,
+      "mid": 340,
+      "high": 490
+    },
+    {
+      "jobCode": "VAL-RF-FASC-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 160,
+      "mid": 240,
+      "high": 360
+    },
+    {
+      "jobCode": "VAL-RF-FASC-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 18,
+      "low": 530,
+      "mid": 800,
+      "high": 1220
+    },
+    {
+      "jobCode": "VAL-RF-FASC-RPL-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 10,
+      "low": 360,
+      "mid": 540,
+      "high": 820
+    },
+    {
+      "jobCode": "VAL-RF-FASC-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 10,
+      "low": 380,
+      "mid": 580,
+      "high": 870
+    },
+    {
+      "jobCode": "VAL-RF-FLAT-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 30,
+      "low": 1670,
+      "mid": 2520,
+      "high": 3800
+    },
+    {
+      "jobCode": "VAL-RF-FLAT-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 1270,
+      "mid": 1980,
+      "high": 3090
+    },
+    {
+      "jobCode": "VAL-RF-FLAT-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 110,
+      "mid": 160,
+      "high": 240
+    },
+    {
+      "jobCode": "VAL-RF-FLAT-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 160,
+      "mid": 240,
+      "high": 360
+    },
+    {
+      "jobCode": "VAL-RF-FLAT-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 30,
+      "low": 1820,
+      "mid": 2740,
+      "high": 4130
+    },
+    {
+      "jobCode": "VAL-RF-FLAT-RPL-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 1420,
+      "mid": 2170,
+      "high": 3310
+    },
+    {
+      "jobCode": "VAL-RF-FLAT-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 30,
+      "low": 2420,
+      "mid": 3660,
+      "high": 5550
+    },
+    {
+      "jobCode": "VAL-RF-GUTT-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 130,
+      "mid": 200,
+      "high": 310
+    },
+    {
+      "jobCode": "VAL-RF-GUTT-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 95,
+      "mid": 150,
+      "high": 220
+    },
+    {
+      "jobCode": "VAL-RF-GUTT-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 85,
+      "mid": 130,
+      "high": 190
+    },
+    {
+      "jobCode": "VAL-RF-GUTT-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 18,
+      "low": 370,
+      "mid": 550,
+      "high": 830
+    },
+    {
+      "jobCode": "VAL-RF-GUTT-RPL-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 18,
+      "low": 600,
+      "mid": 920,
+      "high": 1410
+    },
+    {
+      "jobCode": "VAL-RF-GUTT-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 12,
+      "low": 510,
+      "mid": 770,
+      "high": 1170
+    },
+    {
+      "jobCode": "VAL-RF-GUTT-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 18,
+      "low": 220,
+      "mid": 330,
+      "high": 490
+    },
+    {
+      "jobCode": "VAL-RF-ROMA-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 50,
+      "mid": 75,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-RF-ROMA-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 220,
+      "mid": 320,
+      "high": 490
+    },
+    {
+      "jobCode": "VAL-RF-ROMA-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 80,
+      "low": 770,
+      "mid": 1160,
+      "high": 1750
+    },
+    {
+      "jobCode": "VAL-RF-ROMA-MNT-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 80,
+      "low": 230,
+      "mid": 350,
+      "high": 530
+    },
+    {
+      "jobCode": "VAL-RF-ROMA-MNT-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 170,
+      "mid": 250,
+      "high": 370
+    },
+    {
+      "jobCode": "VAL-RF-ROMA-REF-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 80,
+      "low": 1120,
+      "mid": 1690,
+      "high": 2530
+    },
+    {
+      "jobCode": "VAL-RF-ROMA-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 160,
+      "mid": 240,
+      "high": 350
+    },
+    {
+      "jobCode": "VAL-RF-RORE-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 60,
+      "mid": 90,
+      "high": 140
+    },
+    {
+      "jobCode": "VAL-RF-RORE-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 80,
+      "low": 4630,
+      "mid": 6980,
+      "high": 10500
+    },
+    {
+      "jobCode": "VAL-RF-RORE-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 80,
+      "low": 6690,
+      "mid": 10100,
+      "high": 15400
+    },
+    {
+      "jobCode": "VAL-RF-RORE-PRC-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 80,
+      "low": 8770,
+      "mid": 13300,
+      "high": 20200
+    },
+    {
+      "jobCode": "VAL-RF-RORE-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 60,
+      "low": 2560,
+      "mid": 3860,
+      "high": 5810
+    },
+    {
+      "jobCode": "VAL-RF-RORE-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 80,
+      "low": 2350,
+      "mid": 3650,
+      "high": 5650
+    },
+    {
+      "jobCode": "VAL-RF-RREP-DIA-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 95,
+      "mid": 150,
+      "high": 220
+    },
+    {
+      "jobCode": "VAL-RF-RREP-RMJ-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1070,
+      "mid": 1610,
+      "high": 2430
+    },
+    {
+      "jobCode": "VAL-RF-RREP-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 360,
+      "mid": 510,
+      "high": 730
+    },
+    {
+      "jobCode": "VAL-RF-RREP-RMN-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 220,
+      "mid": 340,
+      "high": 500
+    },
+    {
+      "jobCode": "VAL-RF-RREP-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 470,
+      "mid": 710,
+      "high": 1060
+    },
+    {
+      "jobCode": "VAL-RF-RREP-RST-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 440,
+      "mid": 670,
+      "high": 1010
+    },
+    {
+      "jobCode": "VAL-RF-SKYL-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 550,
+      "mid": 830,
+      "high": 1230
+    },
+    {
+      "jobCode": "VAL-RF-SKYL-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 710,
+      "mid": 1100,
+      "high": 1710
+    },
+    {
+      "jobCode": "VAL-RF-SKYL-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 410,
+      "mid": 630,
+      "high": 970
+    },
+    {
+      "jobCode": "VAL-RF-SKYL-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 130,
+      "mid": 200,
+      "high": 310
+    },
+    {
+      "jobCode": "VAL-RF-SKYL-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 100,
+      "mid": 150,
+      "high": 220
+    },
+    {
+      "jobCode": "VAL-RF-SKYL-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 140,
+      "mid": 210,
+      "high": 310
+    },
+    {
+      "jobCode": "VAL-RF-SKYL-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 540,
+      "mid": 800,
+      "high": 1200
+    },
+    {
+      "jobCode": "VAL-RF-TILE-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 8,
+      "low": 230,
+      "mid": 340,
+      "high": 520
+    },
+    {
+      "jobCode": "VAL-RF-TILE-REF-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 40,
+      "low": 1590,
+      "mid": 2400,
+      "high": 3600
+    },
+    {
+      "jobCode": "VAL-RF-TILE-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 170,
+      "mid": 260,
+      "high": 380
+    },
+    {
+      "jobCode": "VAL-RF-TILE-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 35,
+      "low": 1990,
+      "mid": 2840,
+      "high": 4050
+    },
+    {
+      "jobCode": "VAL-RF-TILE-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 6,
+      "low": 340,
+      "mid": 510,
+      "high": 760
+    },
+    {
+      "jobCode": "VAL-RF-TILE-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 8,
+      "low": 310,
+      "mid": 470,
+      "high": 710
+    },
+    {
+      "jobCode": "VAL-RF-WATE-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 60,
+      "mid": 90,
+      "high": 140
+    },
+    {
+      "jobCode": "VAL-RF-WATE-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 30,
+      "low": 740,
+      "mid": 1120,
+      "high": 1700
+    },
+    {
+      "jobCode": "VAL-RF-WATE-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 15,
+      "low": 480,
+      "mid": 730,
+      "high": 1110
+    },
+    {
+      "jobCode": "VAL-RF-WATE-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 30,
+      "low": 320,
+      "mid": 490,
+      "high": 750
+    },
+    {
+      "jobCode": "VAL-RF-WATE-REF-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 12,
+      "low": 1120,
+      "mid": 1690,
+      "high": 2550
+    },
+    {
+      "jobCode": "VAL-RF-WATE-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 170,
+      "mid": 250,
+      "high": 380
+    },
+    {
+      "jobCode": "VAL-RF-WATE-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 25,
+      "low": 1370,
+      "mid": 1950,
+      "high": 2790
+    },
+    {
+      "jobCode": "VAL-RN-BARE-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 3380,
+      "mid": 5090,
+      "high": 7660
+    },
+    {
+      "jobCode": "VAL-RN-BARE-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1690,
+      "mid": 2520,
+      "high": 3770
+    },
+    {
+      "jobCode": "VAL-RN-BARE-PRC-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 5400,
+      "mid": 7470,
+      "high": 10300
+    },
+    {
+      "jobCode": "VAL-RN-BARE-REF-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1330,
+      "mid": 2010,
+      "high": 3030
+    },
+    {
+      "jobCode": "VAL-RN-BARE-REF-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1610,
+      "mid": 2360,
+      "high": 3460
+    },
+    {
+      "jobCode": "VAL-RN-BARE-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1060,
+      "mid": 1610,
+      "high": 2440
+    },
+    {
+      "jobCode": "VAL-RN-BARE-RPL-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 640,
+      "mid": 970,
+      "high": 1470
+    },
+    {
+      "jobCode": "VAL-RN-BASE-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 100,
+      "mid": 150,
+      "high": 220
+    },
+    {
+      "jobCode": "VAL-RN-BASE-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 560,
+      "mid": 870,
+      "high": 1330
+    },
+    {
+      "jobCode": "VAL-RN-BASE-PRC-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 30,
+      "low": 31500,
+      "mid": 47100,
+      "high": 70500
+    },
+    {
+      "jobCode": "VAL-RN-BASE-REF-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 30,
+      "low": 1130,
+      "mid": 1660,
+      "high": 2430
+    },
+    {
+      "jobCode": "VAL-RN-BASE-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 510,
+      "mid": 780,
+      "high": 1200
+    },
+    {
+      "jobCode": "VAL-RN-BASE-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 40,
+      "low": 2780,
+      "mid": 4120,
+      "high": 6110
+    },
+    {
+      "jobCode": "VAL-RN-EXPA-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 80,
+      "low": 860,
+      "mid": 1250,
+      "high": 1830
+    },
+    {
+      "jobCode": "VAL-RN-EXPA-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 10,
+      "low": 220,
+      "mid": 310,
+      "high": 460
+    },
+    {
+      "jobCode": "VAL-RN-EXPA-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 30,
+      "low": 320,
+      "mid": 470,
+      "high": 690
+    },
+    {
+      "jobCode": "VAL-RN-EXPA-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 80,
+      "low": 240,
+      "mid": 360,
+      "high": 520
+    },
+    {
+      "jobCode": "VAL-RN-EXPA-MNT-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 60,
+      "low": 430,
+      "mid": 620,
+      "high": 910
+    },
+    {
+      "jobCode": "VAL-RN-EXPA-REF-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 80,
+      "low": 1230,
+      "mid": 1790,
+      "high": 2610
+    },
+    {
+      "jobCode": "VAL-RN-EXTE-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 70,
+      "mid": 100,
+      "high": 150
+    },
+    {
+      "jobCode": "VAL-RN-EXTE-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 3360,
+      "mid": 5070,
+      "high": 7630
+    },
+    {
+      "jobCode": "VAL-RN-EXTE-PRC-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 24600,
+      "mid": 37000,
+      "high": 55500
+    },
+    {
+      "jobCode": "VAL-RN-EXTE-PRC-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 40,
+      "low": 37600,
+      "mid": 56600,
+      "high": 85200
+    },
+    {
+      "jobCode": "VAL-RN-EXTE-PRS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 15,
+      "low": 7600,
+      "mid": 11600,
+      "high": 17700
+    },
+    {
+      "jobCode": "VAL-RN-EXTE-PRS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 5760,
+      "mid": 8660,
+      "high": 13000
+    },
+    {
+      "jobCode": "VAL-RN-FLOO-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 8,
+      "low": 190,
+      "mid": 260,
+      "high": 360
+    },
+    {
+      "jobCode": "VAL-RN-FLOO-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 8,
+      "low": 85,
+      "mid": 120,
+      "high": 160
+    },
+    {
+      "jobCode": "VAL-RN-FLOO-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 770,
+      "mid": 1140,
+      "high": 1690
+    },
+    {
+      "jobCode": "VAL-RN-FLOO-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 15,
+      "low": 620,
+      "mid": 920,
+      "high": 1350
+    },
+    {
+      "jobCode": "VAL-RN-FLOO-INS-05",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 1130,
+      "mid": 1740,
+      "high": 2690
+    },
+    {
+      "jobCode": "VAL-RN-FLOO-INS-06",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 570,
+      "mid": 870,
+      "high": 1320
+    },
+    {
+      "jobCode": "VAL-RN-FLOO-REF-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 430,
+      "mid": 630,
+      "high": 930
+    },
+    {
+      "jobCode": "VAL-RN-FULL-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 70,
+      "mid": 100,
+      "high": 150
+    },
+    {
+      "jobCode": "VAL-RN-FULL-PRC-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 80,
+      "low": 51400,
+      "mid": 77300,
+      "high": 116000
+    },
+    {
+      "jobCode": "VAL-RN-FULL-PRS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 80,
+      "low": 2580,
+      "mid": 3770,
+      "high": 5520
+    },
+    {
+      "jobCode": "VAL-RN-FULL-REF-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 80,
+      "low": 11100,
+      "mid": 16600,
+      "high": 24700
+    },
+    {
+      "jobCode": "VAL-RN-FULL-REF-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 80,
+      "low": 20300,
+      "mid": 30400,
+      "high": 45500
+    },
+    {
+      "jobCode": "VAL-RN-FULL-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 360,
+      "mid": 520,
+      "high": 760
+    },
+    {
+      "jobCode": "VAL-RN-LOFT-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 60,
+      "mid": 90,
+      "high": 130
+    },
+    {
+      "jobCode": "VAL-RN-LOFT-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 350,
+      "mid": 520,
+      "high": 780
+    },
+    {
+      "jobCode": "VAL-RN-LOFT-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 4850,
+      "mid": 7260,
+      "high": 10900
+    },
+    {
+      "jobCode": "VAL-RN-LOFT-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1820,
+      "mid": 2780,
+      "high": 4240
+    },
+    {
+      "jobCode": "VAL-RN-LOFT-PRC-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 30,
+      "low": 25300,
+      "mid": 38000,
+      "high": 57100
+    },
+    {
+      "jobCode": "VAL-RN-LOFT-PRS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 650,
+      "mid": 960,
+      "high": 1420
+    },
+    {
+      "jobCode": "VAL-RN-LUXU-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 55,
+      "mid": 75,
+      "high": 110
+    },
+    {
+      "jobCode": "VAL-RN-LUXU-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 3,
+      "low": 190,
+      "mid": 260,
+      "high": 350
+    },
+    {
+      "jobCode": "VAL-RN-LUXU-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 3,
+      "low": 220,
+      "mid": 320,
+      "high": 470
+    },
+    {
+      "jobCode": "VAL-RN-LUXU-PRC-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 9590,
+      "mid": 13300,
+      "high": 18500
+    },
+    {
+      "jobCode": "VAL-RN-LUXU-REF-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 2200,
+      "mid": 3400,
+      "high": 5240
+    },
+    {
+      "jobCode": "VAL-RN-LUXU-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 460,
+      "mid": 710,
+      "high": 1090
+    },
+    {
+      "jobCode": "VAL-RN-LUXU-RPL-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1100,
+      "mid": 1710,
+      "high": 2660
+    },
+    {
+      "jobCode": "VAL-RN-PAIN-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 15,
+      "low": 95,
+      "mid": 130,
+      "high": 180
+    },
+    {
+      "jobCode": "VAL-RN-PAIN-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 40,
+      "low": 300,
+      "mid": 440,
+      "high": 650
+    },
+    {
+      "jobCode": "VAL-RN-PAIN-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 4,
+      "low": 210,
+      "mid": 310,
+      "high": 450
+    },
+    {
+      "jobCode": "VAL-RN-PAIN-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 25,
+      "low": 250,
+      "mid": 370,
+      "high": 540
+    },
+    {
+      "jobCode": "VAL-RN-PAIN-PRC-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 310,
+      "mid": 450,
+      "high": 660
+    },
+    {
+      "jobCode": "VAL-RN-PAIN-PRS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 25,
+      "low": 200,
+      "mid": 290,
+      "high": 420
+    },
+    {
+      "jobCode": "VAL-RN-PAIN-REF-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 15,
+      "low": 220,
+      "mid": 320,
+      "high": 470
+    },
+    {
+      "jobCode": "VAL-RN-PLAS-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 30,
+      "low": 1300,
+      "mid": 1910,
+      "high": 2810
+    },
+    {
+      "jobCode": "VAL-RN-PLAS-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 12,
+      "low": 760,
+      "mid": 1120,
+      "high": 1650
+    },
+    {
+      "jobCode": "VAL-RN-PLAS-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 550,
+      "mid": 800,
+      "high": 1180
+    },
+    {
+      "jobCode": "VAL-RN-PLAS-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 15,
+      "low": 590,
+      "mid": 880,
+      "high": 1300
+    },
+    {
+      "jobCode": "VAL-RN-PLAS-INS-05",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 160,
+      "mid": 240,
+      "high": 350
+    },
+    {
+      "jobCode": "VAL-RN-PLAS-REF-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 30,
+      "low": 670,
+      "mid": 980,
+      "high": 1430
+    },
+    {
+      "jobCode": "VAL-RN-PLAS-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 85,
+      "mid": 120,
+      "high": 180
+    },
+    {
+      "jobCode": "VAL-RN-STRU-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 130,
+      "mid": 200,
+      "high": 310
+    },
+    {
+      "jobCode": "VAL-RN-STRU-PRC-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 2640,
+      "mid": 3920,
+      "high": 5820
+    },
+    {
+      "jobCode": "VAL-RN-STRU-PRS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 560,
+      "mid": 830,
+      "high": 1220
+    },
+    {
+      "jobCode": "VAL-RN-STRU-PRS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 560,
+      "mid": 810,
+      "high": 1180
+    },
+    {
+      "jobCode": "VAL-RN-STRU-PRS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 750,
+      "mid": 1090,
+      "high": 1590
+    },
+    {
+      "jobCode": "VAL-RN-STRU-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 3,
+      "low": 280,
+      "mid": 410,
+      "high": 590
+    },
+    {
+      "jobCode": "VAL-RN-STRU-RST-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 3,
+      "low": 420,
+      "mid": 610,
+      "high": 880
+    },
+    {
+      "jobCode": "VAL-SE-BATT-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 45,
+      "mid": 65,
+      "high": 100
+    },
+    {
+      "jobCode": "VAL-SE-BATT-DIA-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 55,
+      "mid": 80,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-SE-BATT-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 8,
+      "low": 3680,
+      "mid": 5750,
+      "high": 9000
+    },
+    {
+      "jobCode": "VAL-SE-BATT-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 2970,
+      "mid": 4560,
+      "high": 7020
+    },
+    {
+      "jobCode": "VAL-SE-BATT-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 380,
+      "mid": 580,
+      "high": 880
+    },
+    {
+      "jobCode": "VAL-SE-BATT-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 45,
+      "mid": 65,
+      "high": 100
+    },
+    {
+      "jobCode": "VAL-SE-BATT-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1460,
+      "mid": 2340,
+      "high": 3750
+    },
+    {
+      "jobCode": "VAL-SE-ENER-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 150,
+      "mid": 230,
+      "high": 340
+    },
+    {
+      "jobCode": "VAL-SE-ENER-ASM-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 65,
+      "mid": 100,
+      "high": 150
+    },
+    {
+      "jobCode": "VAL-SE-ENER-ASM-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 130,
+      "mid": 200,
+      "high": 300
+    },
+    {
+      "jobCode": "VAL-SE-ENER-ASM-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 190,
+      "mid": 280,
+      "high": 420
+    },
+    {
+      "jobCode": "VAL-SE-ENER-ASM-05",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 140,
+      "mid": 210,
+      "high": 320
+    },
+    {
+      "jobCode": "VAL-SE-ENMO-DIA-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 60,
+      "mid": 85,
+      "high": 130
+    },
+    {
+      "jobCode": "VAL-SE-ENMO-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 410,
+      "mid": 620,
+      "high": 940
+    },
+    {
+      "jobCode": "VAL-SE-ENMO-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 470,
+      "mid": 730,
+      "high": 1130
+    },
+    {
+      "jobCode": "VAL-SE-ENMO-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 390,
+      "mid": 610,
+      "high": 940
+    },
+    {
+      "jobCode": "VAL-SE-ENMO-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 120,
+      "mid": 170,
+      "high": 260
+    },
+    {
+      "jobCode": "VAL-SE-ENMO-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 40,
+      "mid": 60,
+      "high": 85
+    },
+    {
+      "jobCode": "VAL-SE-EVCH-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 920,
+      "mid": 1270,
+      "high": 1740
+    },
+    {
+      "jobCode": "VAL-SE-EVCH-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 360,
+      "mid": 500,
+      "high": 700
+    },
+    {
+      "jobCode": "VAL-SE-EVCH-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 180,
+      "mid": 270,
+      "high": 410
+    },
+    {
+      "jobCode": "VAL-SE-EVCH-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1170,
+      "mid": 1750,
+      "high": 2620
+    },
+    {
+      "jobCode": "VAL-SE-EVCH-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 70,
+      "mid": 100,
+      "high": 150
+    },
+    {
+      "jobCode": "VAL-SE-EVCH-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 140,
+      "mid": 200,
+      "high": 310
+    },
+    {
+      "jobCode": "VAL-SE-OFF-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 55,
+      "mid": 80,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-SE-OFF-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 4,
+      "low": 5270,
+      "mid": 8150,
+      "high": 12600
+    },
+    {
+      "jobCode": "VAL-SE-OFF-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 3230,
+      "mid": 5030,
+      "high": 7860
+    },
+    {
+      "jobCode": "VAL-SE-OFF-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 230,
+      "mid": 350,
+      "high": 540
+    },
+    {
+      "jobCode": "VAL-SE-OFF-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 90,
+      "mid": 130,
+      "high": 200
+    },
+    {
+      "jobCode": "VAL-SE-OFF-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 3270,
+      "mid": 5240,
+      "high": 8400
+    },
+    {
+      "jobCode": "VAL-SE-OFF-RPL-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1090,
+      "mid": 1740,
+      "high": 2770
+    },
+    {
+      "jobCode": "VAL-SE-ROOF-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 60,
+      "low": 810,
+      "mid": 1210,
+      "high": 1820
+    },
+    {
+      "jobCode": "VAL-SE-ROOF-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 45,
+      "low": 1370,
+      "mid": 2050,
+      "high": 3080
+    },
+    {
+      "jobCode": "VAL-SE-ROOF-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 40,
+      "low": 830,
+      "mid": 1250,
+      "high": 1880
+    },
+    {
+      "jobCode": "VAL-SE-ROOF-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 20,
+      "low": 570,
+      "mid": 870,
+      "high": 1320
+    },
+    {
+      "jobCode": "VAL-SE-ROOF-INS-05",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 50,
+      "low": 920,
+      "mid": 1400,
+      "high": 2130
+    },
+    {
+      "jobCode": "VAL-SE-ROOF-PRS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 50,
+      "low": 360,
+      "mid": 520,
+      "high": 760
+    },
+    {
+      "jobCode": "VAL-SE-ROOF-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 60,
+      "low": 620,
+      "mid": 920,
+      "high": 1380
+    },
+    {
+      "jobCode": "VAL-SE-SOLA-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 55,
+      "mid": 80,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-SE-SOLA-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1790,
+      "mid": 2510,
+      "high": 3510
+    },
+    {
+      "jobCode": "VAL-SE-SOLA-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 3550,
+      "mid": 4950,
+      "high": 6900
+    },
+    {
+      "jobCode": "VAL-SE-SOLA-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 4,
+      "low": 3250,
+      "mid": 5030,
+      "high": 7770
+    },
+    {
+      "jobCode": "VAL-SE-SOLA-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 410,
+      "mid": 650,
+      "high": 1010
+    },
+    {
+      "jobCode": "VAL-SE-SOLA-INS-05",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 4,
+      "low": 3470,
+      "mid": 5440,
+      "high": 8510
+    },
+    {
+      "jobCode": "VAL-SE-SOLA-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 690,
+      "mid": 1090,
+      "high": 1720
+    },
+    {
+      "jobCode": "VAL-SE-SOPA-DIA-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 80,
+      "mid": 120,
+      "high": 180
+    },
+    {
+      "jobCode": "VAL-SE-SOPA-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 200,
+      "mid": 300,
+      "high": 450
+    },
+    {
+      "jobCode": "VAL-SE-SOPA-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 55,
+      "mid": 80,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-SE-SOPA-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 200,
+      "mid": 320,
+      "high": 490
+    },
+    {
+      "jobCode": "VAL-SE-SOPA-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 750,
+      "mid": 1190,
+      "high": 1900
+    },
+    {
+      "jobCode": "VAL-SE-SOPA-RST-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 310,
+      "mid": 470,
+      "high": 710
+    },
+    {
+      "jobCode": "VAL-SE-SOPA-RST-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 150,
+      "mid": 230,
+      "high": 350
+    },
+    {
+      "jobCode": "VAL-SE-SOTH-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1980,
+      "mid": 2740,
+      "high": 3780
+    },
+    {
+      "jobCode": "VAL-SE-SOTH-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1370,
+      "mid": 2130,
+      "high": 3310
+    },
+    {
+      "jobCode": "VAL-SE-SOTH-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 100,
+      "mid": 160,
+      "high": 230
+    },
+    {
+      "jobCode": "VAL-SE-SOTH-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 100,
+      "mid": 150,
+      "high": 220
+    },
+    {
+      "jobCode": "VAL-SE-SOTH-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 940,
+      "mid": 1480,
+      "high": 2330
+    },
+    {
+      "jobCode": "VAL-SE-SOTH-RPL-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 510,
+      "mid": 790,
+      "high": 1240
+    },
+    {
+      "jobCode": "VAL-SE-SOTH-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 230,
+      "mid": 360,
+      "high": 550
+    },
+    {
+      "jobCode": "VAL-SE-WALL-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 80,
+      "low": 4020,
+      "mid": 5980,
+      "high": 8910
+    },
+    {
+      "jobCode": "VAL-SE-WALL-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 80,
+      "low": 1040,
+      "mid": 1580,
+      "high": 2390
+    },
+    {
+      "jobCode": "VAL-SE-WALL-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 40,
+      "low": 2190,
+      "mid": 3270,
+      "high": 4870
+    },
+    {
+      "jobCode": "VAL-SE-WALL-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 60,
+      "low": 4870,
+      "mid": 7400,
+      "high": 11200
+    },
+    {
+      "jobCode": "VAL-SE-WALL-INS-05",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 80,
+      "low": 2050,
+      "mid": 3060,
+      "high": 4580
+    },
+    {
+      "jobCode": "VAL-SE-WALL-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 10,
+      "low": 400,
+      "mid": 580,
+      "high": 860
+    },
+    {
+      "jobCode": "VAL-SS-ACCE-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 550,
+      "mid": 850,
+      "high": 1300
+    },
+    {
+      "jobCode": "VAL-SS-ACCE-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 210,
+      "mid": 310,
+      "high": 480
+    },
+    {
+      "jobCode": "VAL-SS-ACCE-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 160,
+      "mid": 250,
+      "high": 380
+    },
+    {
+      "jobCode": "VAL-SS-ACCE-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 55,
+      "mid": 80,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-SS-ACCE-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 100,
+      "mid": 150,
+      "high": 230
+    },
+    {
+      "jobCode": "VAL-SS-ACCE-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 70,
+      "mid": 100,
+      "high": 160
+    },
+    {
+      "jobCode": "VAL-SS-ALAR-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 790,
+      "mid": 1230,
+      "high": 1900
+    },
+    {
+      "jobCode": "VAL-SS-ALAR-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 930,
+      "mid": 1430,
+      "high": 2190
+    },
+    {
+      "jobCode": "VAL-SS-ALAR-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 75,
+      "mid": 120,
+      "high": 180
+    },
+    {
+      "jobCode": "VAL-SS-ALAR-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 2,
+      "low": 140,
+      "mid": 220,
+      "high": 340
+    },
+    {
+      "jobCode": "VAL-SS-ALAR-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 60,
+      "mid": 95,
+      "high": 140
+    },
+    {
+      "jobCode": "VAL-SS-ALAR-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 70,
+      "mid": 110,
+      "high": 160
+    },
+    {
+      "jobCode": "VAL-SS-ALAR-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 160,
+      "mid": 250,
+      "high": 380
+    },
+    {
+      "jobCode": "VAL-SS-AUTO-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1250,
+      "mid": 1940,
+      "high": 3000
+    },
+    {
+      "jobCode": "VAL-SS-AUTO-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 3240,
+      "mid": 5070,
+      "high": 7920
+    },
+    {
+      "jobCode": "VAL-SS-AUTO-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 60,
+      "mid": 85,
+      "high": 130
+    },
+    {
+      "jobCode": "VAL-SS-AUTO-RMJ-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 460,
+      "mid": 720,
+      "high": 1130
+    },
+    {
+      "jobCode": "VAL-SS-AUTO-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 110,
+      "mid": 160,
+      "high": 250
+    },
+    {
+      "jobCode": "VAL-SS-AUTO-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 85,
+      "mid": 130,
+      "high": 200
+    },
+    {
+      "jobCode": "VAL-SS-AUTO-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 120,
+      "mid": 190,
+      "high": 290
+    },
+    {
+      "jobCode": "VAL-SS-CCTV-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 780,
+      "mid": 1090,
+      "high": 1510
+    },
+    {
+      "jobCode": "VAL-SS-CCTV-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 270,
+      "mid": 410,
+      "high": 620
+    },
+    {
+      "jobCode": "VAL-SS-CCTV-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 2,
+      "low": 210,
+      "mid": 330,
+      "high": 510
+    },
+    {
+      "jobCode": "VAL-SS-CCTV-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 55,
+      "mid": 80,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-SS-CCTV-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 85,
+      "mid": 130,
+      "high": 190
+    },
+    {
+      "jobCode": "VAL-SS-CCTV-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 580,
+      "mid": 890,
+      "high": 1390
+    },
+    {
+      "jobCode": "VAL-SS-CCTV-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 55,
+      "mid": 80,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-SS-HOME-DIA-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 45,
+      "mid": 65,
+      "high": 100
+    },
+    {
+      "jobCode": "VAL-SS-HOME-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 3,
+      "low": 280,
+      "mid": 430,
+      "high": 640
+    },
+    {
+      "jobCode": "VAL-SS-HOME-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 310,
+      "mid": 480,
+      "high": 760
+    },
+    {
+      "jobCode": "VAL-SS-HOME-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 240,
+      "mid": 370,
+      "high": 570
+    },
+    {
+      "jobCode": "VAL-SS-HOME-REF-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 210,
+      "mid": 330,
+      "high": 500
+    },
+    {
+      "jobCode": "VAL-SS-HOME-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 80,
+      "mid": 120,
+      "high": 180
+    },
+    {
+      "jobCode": "VAL-SS-INTE-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 85,
+      "mid": 120,
+      "high": 170
+    },
+    {
+      "jobCode": "VAL-SS-INTE-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 260,
+      "mid": 400,
+      "high": 600
+    },
+    {
+      "jobCode": "VAL-SS-INTE-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 340,
+      "mid": 520,
+      "high": 800
+    },
+    {
+      "jobCode": "VAL-SS-INTE-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 65,
+      "mid": 95,
+      "high": 140
+    },
+    {
+      "jobCode": "VAL-SS-INTE-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 85,
+      "mid": 130,
+      "high": 200
+    },
+    {
+      "jobCode": "VAL-SS-INTE-RPL-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 370,
+      "mid": 580,
+      "high": 900
+    },
+    {
+      "jobCode": "VAL-SS-SMAR-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 310,
+      "mid": 420,
+      "high": 580
+    },
+    {
+      "jobCode": "VAL-SS-SMAR-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 50,
+      "mid": 75,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-SS-SMAR-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 100,
+      "mid": 160,
+      "high": 240
+    },
+    {
+      "jobCode": "VAL-SS-SMAR-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 400,
+      "mid": 620,
+      "high": 980
+    },
+    {
+      "jobCode": "VAL-SS-SMAR-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 40,
+      "mid": 60,
+      "high": 90
+    },
+    {
+      "jobCode": "VAL-SS-SMAR-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 65,
+      "mid": 95,
+      "high": 150
+    },
+    {
+      "jobCode": "VAL-SS-SMCL-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 180,
+      "mid": 250,
+      "high": 340
+    },
+    {
+      "jobCode": "VAL-SS-SMCL-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 6,
+      "low": 390,
+      "mid": 620,
+      "high": 970
+    },
+    {
+      "jobCode": "VAL-SS-SMCL-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 640,
+      "mid": 990,
+      "high": 1540
+    },
+    {
+      "jobCode": "VAL-SS-SMCL-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 150,
+      "mid": 230,
+      "high": 360
+    },
+    {
+      "jobCode": "VAL-SS-SMCL-INS-05",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 2,
+      "low": 120,
+      "mid": 180,
+      "high": 280
+    },
+    {
+      "jobCode": "VAL-SS-SMCL-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 40,
+      "mid": 60,
+      "high": 90
+    },
+    {
+      "jobCode": "VAL-SS-SMHO-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 55,
+      "mid": 80,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-SS-SMHO-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 830,
+      "mid": 1280,
+      "high": 1980
+    },
+    {
+      "jobCode": "VAL-SS-SMHO-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 360,
+      "mid": 570,
+      "high": 880
+    },
+    {
+      "jobCode": "VAL-SS-SMHO-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 4,
+      "low": 210,
+      "mid": 320,
+      "high": 500
+    },
+    {
+      "jobCode": "VAL-SS-SMHO-PRC-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 6,
+      "low": 3060,
+      "mid": 4740,
+      "high": 7360
+    },
+    {
+      "jobCode": "VAL-SS-SMHO-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 45,
+      "mid": 65,
+      "high": 100
+    },
+    {
+      "jobCode": "VAL-SS-SMLI-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 6,
+      "low": 740,
+      "mid": 1130,
+      "high": 1730
+    },
+    {
+      "jobCode": "VAL-SS-SMLI-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 8,
+      "low": 1560,
+      "mid": 2390,
+      "high": 3670
+    },
+    {
+      "jobCode": "VAL-SS-SMLI-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 290,
+      "mid": 450,
+      "high": 700
+    },
+    {
+      "jobCode": "VAL-SS-SMLI-INS-04",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 3,
+      "low": 160,
+      "mid": 240,
+      "high": 370
+    },
+    {
+      "jobCode": "VAL-SS-SMLI-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 45,
+      "mid": 65,
+      "high": 100
+    },
+    {
+      "jobCode": "VAL-SS-SMLI-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 6,
+      "low": 240,
+      "mid": 370,
+      "high": 570
+    },
+    {
+      "jobCode": "VAL-WD-ALUM-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 35,
+      "mid": 50,
+      "high": 75
+    },
+    {
+      "jobCode": "VAL-WD-ALUM-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 580,
+      "mid": 890,
+      "high": 1370
+    },
+    {
+      "jobCode": "VAL-WD-ALUM-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 3,
+      "low": 190,
+      "mid": 290,
+      "high": 450
+    },
+    {
+      "jobCode": "VAL-WD-ALUM-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 180,
+      "mid": 280,
+      "high": 430
+    },
+    {
+      "jobCode": "VAL-WD-ALUM-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 70,
+      "mid": 100,
+      "high": 150
+    },
+    {
+      "jobCode": "VAL-WD-ALUM-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 640,
+      "mid": 900,
+      "high": 1280
+    },
+    {
+      "jobCode": "VAL-WD-ALUM-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 180,
+      "mid": 270,
+      "high": 410
+    },
+    {
+      "jobCode": "VAL-WD-ENTR-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 240,
+      "mid": 350,
+      "high": 500
+    },
+    {
+      "jobCode": "VAL-WD-ENTR-REF-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 190,
+      "mid": 280,
+      "high": 410
+    },
+    {
+      "jobCode": "VAL-WD-ENTR-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 75,
+      "mid": 110,
+      "high": 160
+    },
+    {
+      "jobCode": "VAL-WD-ENTR-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 510,
+      "mid": 700,
+      "high": 960
+    },
+    {
+      "jobCode": "VAL-WD-ENTR-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1270,
+      "mid": 1990,
+      "high": 3120
+    },
+    {
+      "jobCode": "VAL-WD-ENTR-UPG-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 95,
+      "mid": 140,
+      "high": 220
+    },
+    {
+      "jobCode": "VAL-WD-FOLD-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1880,
+      "mid": 2930,
+      "high": 4570
+    },
+    {
+      "jobCode": "VAL-WD-FOLD-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 700,
+      "mid": 1090,
+      "high": 1700
+    },
+    {
+      "jobCode": "VAL-WD-FOLD-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 4,
+      "low": 1600,
+      "mid": 2520,
+      "high": 3970
+    },
+    {
+      "jobCode": "VAL-WD-FOLD-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 60,
+      "mid": 85,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-WD-FOLD-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 130,
+      "mid": 190,
+      "high": 280
+    },
+    {
+      "jobCode": "VAL-WD-FOLD-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 2010,
+      "mid": 3110,
+      "high": 4820
+    },
+    {
+      "jobCode": "VAL-WD-GARA-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1010,
+      "mid": 1500,
+      "high": 2240
+    },
+    {
+      "jobCode": "VAL-WD-GARA-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 60,
+      "mid": 85,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-WD-GARA-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 140,
+      "mid": 210,
+      "high": 310
+    },
+    {
+      "jobCode": "VAL-WD-GARA-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 330,
+      "mid": 510,
+      "high": 790
+    },
+    {
+      "jobCode": "VAL-WD-GARA-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 370,
+      "mid": 570,
+      "high": 880
+    },
+    {
+      "jobCode": "VAL-WD-GARA-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1460,
+      "mid": 2200,
+      "high": 3310
+    },
+    {
+      "jobCode": "VAL-WD-GLAZ-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 4,
+      "low": 1070,
+      "mid": 1650,
+      "high": 2550
+    },
+    {
+      "jobCode": "VAL-WD-GLAZ-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 670,
+      "mid": 1030,
+      "high": 1600
+    },
+    {
+      "jobCode": "VAL-WD-GLAZ-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 100,
+      "mid": 140,
+      "high": 210
+    },
+    {
+      "jobCode": "VAL-WD-GLAZ-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 65,
+      "mid": 90,
+      "high": 130
+    },
+    {
+      "jobCode": "VAL-WD-GLAZ-RMN-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 95,
+      "mid": 140,
+      "high": 210
+    },
+    {
+      "jobCode": "VAL-WD-GLAZ-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1.5,
+      "low": 310,
+      "mid": 460,
+      "high": 690
+    },
+    {
+      "jobCode": "VAL-WD-GLAZ-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 6,
+      "low": 230,
+      "mid": 350,
+      "high": 530
+    },
+    {
+      "jobCode": "VAL-WD-NONE-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 300,
+      "mid": 420,
+      "high": 580
+    },
+    {
+      "jobCode": "VAL-WD-PVC-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 35,
+      "mid": 50,
+      "high": 75
+    },
+    {
+      "jobCode": "VAL-WD-PVC-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 430,
+      "mid": 650,
+      "high": 990
+    },
+    {
+      "jobCode": "VAL-WD-PVC-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 610,
+      "mid": 940,
+      "high": 1450
+    },
+    {
+      "jobCode": "VAL-WD-PVC-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 70,
+      "mid": 100,
+      "high": 150
+    },
+    {
+      "jobCode": "VAL-WD-PVC-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 400,
+      "mid": 540,
+      "high": 750
+    },
+    {
+      "jobCode": "VAL-WD-PVC-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 160,
+      "mid": 250,
+      "high": 370
+    },
+    {
+      "jobCode": "VAL-WD-PVC-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 3,
+      "low": 60,
+      "mid": 85,
+      "high": 120
+    },
+    {
+      "jobCode": "VAL-WD-SHUT-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 2,
+      "low": 490,
+      "mid": 740,
+      "high": 1130
+    },
+    {
+      "jobCode": "VAL-WD-SHUT-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 2,
+      "low": 500,
+      "mid": 770,
+      "high": 1170
+    },
+    {
+      "jobCode": "VAL-WD-SHUT-INS-03",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 2,
+      "low": 780,
+      "mid": 1230,
+      "high": 1920
+    },
+    {
+      "jobCode": "VAL-WD-SHUT-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 70,
+      "mid": 100,
+      "high": 140
+    },
+    {
+      "jobCode": "VAL-WD-SHUT-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 2,
+      "low": 520,
+      "mid": 790,
+      "high": 1190
+    },
+    {
+      "jobCode": "VAL-WD-SHUT-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 190,
+      "mid": 290,
+      "high": 430
+    },
+    {
+      "jobCode": "VAL-WD-SHUT-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 3,
+      "low": 100,
+      "mid": 140,
+      "high": 210
+    },
+    {
+      "jobCode": "VAL-WD-SLID-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 720,
+      "mid": 1080,
+      "high": 1600
+    },
+    {
+      "jobCode": "VAL-WD-SLID-INS-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 640,
+      "mid": 990,
+      "high": 1550
+    },
+    {
+      "jobCode": "VAL-WD-SLID-PRC-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 8,
+      "low": 1500,
+      "mid": 2310,
+      "high": 3560
+    },
+    {
+      "jobCode": "VAL-WD-SLID-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 110,
+      "mid": 160,
+      "high": 230
+    },
+    {
+      "jobCode": "VAL-WD-SLID-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 800,
+      "mid": 1180,
+      "high": 1740
+    },
+    {
+      "jobCode": "VAL-WD-SLID-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1500,
+      "mid": 2270,
+      "high": 3440
+    },
+    {
+      "jobCode": "VAL-WD-TIMB-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 720,
+      "mid": 1110,
+      "high": 1720
+    },
+    {
+      "jobCode": "VAL-WD-TIMB-MNT-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 4,
+      "low": 250,
+      "mid": 370,
+      "high": 530
+    },
+    {
+      "jobCode": "VAL-WD-TIMB-REF-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 270,
+      "mid": 400,
+      "high": 580
+    },
+    {
+      "jobCode": "VAL-WD-TIMB-RMN-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 95,
+      "mid": 140,
+      "high": 200
+    },
+    {
+      "jobCode": "VAL-WD-TIMB-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 1360,
+      "mid": 2110,
+      "high": 3290
+    },
+    {
+      "jobCode": "VAL-WD-TIMB-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 4,
+      "low": 110,
+      "mid": 150,
+      "high": 220
+    },
+    {
+      "jobCode": "VAL-WD-WIND-ASM-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 45,
+      "mid": 65,
+      "high": 95
+    },
+    {
+      "jobCode": "VAL-WD-WIND-INS-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 200,
+      "mid": 290,
+      "high": 420
+    },
+    {
+      "jobCode": "VAL-WD-WIND-RPL-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 580,
+      "mid": 880,
+      "high": 1340
+    },
+    {
+      "jobCode": "VAL-WD-WIND-RPL-02",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 860,
+      "mid": 1320,
+      "high": 2030
+    },
+    {
+      "jobCode": "VAL-WD-WIND-RST-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 150,
+      "mid": 220,
+      "high": 320
+    },
+    {
+      "jobCode": "VAL-WD-WIND-UPG-01",
+      "market": "pt",
+      "status": "priced",
+      "quantity": 1,
+      "low": 260,
+      "mid": 400,
+      "high": 610
+    }
+  ]
+}

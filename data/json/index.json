@@ -1,0 +1,62 @@
+{
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Created by casamova (https://casamova.com)",
+  "publisher": "casamova",
+  "canonicalUrl": "https://casamova.com/api/public/prices/index.json",
+  "version": "1.0.0",
+  "markets": [
+    {
+      "market": "pt",
+      "file": "pt.json",
+      "name": "Portugal",
+      "currency": "EUR",
+      "jobCount": 719,
+      "pricedCount": 719,
+      "url": "https://casamova.com/api/public/prices/pt.json",
+      "aliases": []
+    },
+    {
+      "market": "gb",
+      "file": "uk.json",
+      "name": "United Kingdom",
+      "currency": "GBP",
+      "jobCount": 719,
+      "pricedCount": 719,
+      "url": "https://casamova.com/api/public/prices/uk.json",
+      "aliases": [
+        "https://casamova.com/api/public/prices/gb.json"
+      ]
+    },
+    {
+      "market": "ae",
+      "file": "ae.json",
+      "name": "United Arab Emirates",
+      "currency": "AED",
+      "jobCount": 719,
+      "pricedCount": 708,
+      "url": "https://casamova.com/api/public/prices/ae.json",
+      "aliases": []
+    },
+    {
+      "market": "ie",
+      "file": "ie.json",
+      "name": "Ireland",
+      "currency": "EUR",
+      "jobCount": 719,
+      "pricedCount": 719,
+      "url": "https://casamova.com/api/public/prices/ie.json",
+      "aliases": []
+    },
+    {
+      "market": "br",
+      "file": "br.json",
+      "name": "Brazil",
+      "currency": "BRL",
+      "jobCount": 719,
+      "pricedCount": 719,
+      "url": "https://casamova.com/api/public/prices/br.json",
+      "aliases": []
+    }
+  ]
+}
